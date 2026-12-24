@@ -1,0 +1,313 @@
+{
+  "RuleNumber": "17",
+  "Name": "裁判",
+  "Questions": [
+    {
+      "QuestionNumber": "17.1",
+      "Phrase": "兩名裁判判由哪隊擲界外球意見不一，如何處理？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "由場內裁判決定",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "由底線裁判決定",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "兩名裁判經協商後取得一致意見",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "暫停",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "不用暫停，鳴哨後擲界外球",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "2:8d",
+        "17:7"
+      ]
+    },
+    {
+      "QuestionNumber": "17.2",
+      "Phrase": "由於公開計時器故障無法發出自動完場訊號，雖然比賽時間已經結束，但計時員未注意到該故障而沒有作出任何反應。在這種情況下，應由誰人發出完場訊號？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "只有記錄員",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "只有場內裁判",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "只有技術代表",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "只有兩位裁判中的任何一位",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "只有計時員",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "f",
+          "Phrase": "計時員、技術代表或兩位裁判中的任何一位",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "2:3",
+        "17:9"
+      ]
+    },
+    {
+      "QuestionNumber": "17.3",
+      "Phrase": "黑隊2號犯規，場內裁判判斷為取消資格（裁判出示紅牌）和自由球，底線裁判判斷為退場2分鐘和七米球。應如何執行罰則及如何恢復比賽？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "如無法達成一致裁決，黑隊2號退場2分鐘",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "如無法達成一致裁決，取消黑隊2號資格（裁判出示紅牌）",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "如無法達成一致裁決，自由球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "如無法達成一致裁決，七米球",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "裁判應先通過協商作出一致裁決",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "17:6"
+      ]
+    },
+    {
+      "QuestionNumber": "17.4",
+      "Phrase": "如對比賽計時有疑惑時，由誰確定時間？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "計時員和記錄員",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "兩名裁判一同確定時間",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "計時員",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "兩名裁判和計時員一同確定時間",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "17:9"
+      ]
+    },
+    {
+      "QuestionNumber": "17.5",
+      "Phrase": "哪些判罰要作出書面報告？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "所有被判取消資格的判罰（被判三次退場2分鐘除外）",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "除警告外的所有處罰",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "所有退場2分鐘和取消資格",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "在比賽最後30秒內，因危險性犯規或嚴重不君子行為而被取消資格，且其動作意圖阻止對方創造得分機會",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "因極端不君子行為而被判取消資格",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "f",
+          "Phrase": "在比賽最後30秒內，任何漸進處罰，且其動作意圖阻止對方創造得分機會",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "8:5",
+        "8:10a-b",
+        "16:6",
+        "17:10"
+      ]
+    },
+    {
+      "QuestionNumber": "17.6",
+      "Phrase": "比賽期間，誰可以向裁判表達意見？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "每位參賽球員",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "每位球隊職員",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "球隊職員代表",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "隊長",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "4:2",
+        "17:11"
+      ]
+    },
+    {
+      "QuestionNumber": "17.7",
+      "Phrase": "裁判對比賽的剩餘時間意見不一，底線裁判（記錄表上填寫第一位的裁判）認為還有50秒，場內裁判認為還有42秒。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "以較長的時間為準，即50秒",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "由記錄表上填寫第一位的裁判決定，即50秒",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "以場內裁判為準，即42秒",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "兩名裁判必須達成一致意見",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "17:9"
+      ]
+    },
+    {
+      "QuestionNumber": "17.8",
+      "Phrase": "比賽開始時，誰是場內裁判，誰是底線裁判？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "記錄表上填寫第一位的裁判為場內裁判",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "記錄表上填寫第一位的裁判為底線裁判",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "擲毫決定",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "兩者均可，裁判自行決定",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "17:1"
+      ]
+    },
+    {
+      "QuestionNumber": "17.9",
+      "Phrase": "兩名裁判同時對兩名球員的互相碰撞鳴哨，場內裁判判進攻犯規，但底線裁判判防守犯規。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "由底線裁判決定",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "由場內裁判決定",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "兩名裁判經過協商後，達成一致判決",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "必須暫停",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "只有當一致判決對進攻隊不利時，才需要暫停",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "f",
+          "Phrase": "如裁判使用電子儀器作內部通訊時，無須暫停",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "17:7"
+      ]
+    }
+  ]
+}

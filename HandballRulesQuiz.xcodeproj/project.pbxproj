@@ -1,0 +1,567 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		004DCDA64773D1AE031AE353 /* OptionRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F13EB04CF3812C4435452D2 /* OptionRowView.swift */; };
+		0488512009DC0FBA4CB758C4 /* Rulebook_En.json in Resources */ = {isa = PBXBuildFile; fileRef = 9F3F4C62C78A50BF7AD01CC3 /* Rulebook_En.json */; };
+		04BDFEF33F57897F51D99409 /* Rules in Resources */ = {isa = PBXBuildFile; fileRef = B504DB89E621D02EEF7D87C1 /* Rules */; };
+		0AC9E4CD901FF6F1DEEDE288 /* RuleSelectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B38DC758660C47F8F8B6C03D /* RuleSelectionView.swift */; };
+		10F1B8111FCC25C989509015 /* LocalizedStrings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2606BD29909D9FC309B22AF8 /* LocalizedStrings.swift */; };
+		4B1FB6E9AFAB3E5F9B3CBAFB /* HandballRulesQuizApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D30FA9806554616CBFCF839C /* HandballRulesQuizApp.swift */; };
+		4BCBB0C63A600663C74037E0 /* QuizViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAA1B399E69542AB8191B0D9 /* QuizViewModel.swift */; };
+		56141FE1152FE5E2BDF61676 /* QuizModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97F92D9808E768F2F2BD9A08 /* QuizModels.swift */; };
+		5C12ADA00F46E3C3E025EDEA /* RulebookStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7C0CF59C729F95934D069E1 /* RulebookStore.swift */; };
+		5E777718FB72150E54AC408F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FD0F91677F6DCAC2B7ABB9B3 /* Assets.xcassets */; };
+		76CF1E99186EF09AA6EE532F /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 84F850D99379A052B16E147B /* InfoPlist.strings */; };
+		7C793DD9D6CAB25123649D5A /* Rulebook_Zh_hk.json in Resources */ = {isa = PBXBuildFile; fileRef = 46EE9C504525BBBC2C2AF923 /* Rulebook_Zh_hk.json */; };
+		A9A835676A5D7C679B6EF09A /* SessionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F3737E705BBE1F1135D1E54 /* SessionStore.swift */; };
+		B818BDD2CE9A2DB2BD12AC1F /* QuestionBankLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90ACF5845E7B6DA202F424A8 /* QuestionBankLoader.swift */; };
+		DBF48D142EE3A71CCD24DB63 /* HandballRulesQuizTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 757C5EE35CC228DCAE89F541 /* HandballRulesQuizTests.swift */; };
+		E0D34DF47FA31BDB8C178D06 /* RuleReferenceLocalizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = D30439E459D4FFE6851F757F /* RuleReferenceLocalizer.swift */; };
+		E109354EBB2336EF7E826486 /* RulebookSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28CDA4D2E0FAC96871DF311A /* RulebookSheetView.swift */; };
+		E922A12B4309BD7740FC5D81 /* SettingsSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89852BA2EC38FDF5E94571CF /* SettingsSheetView.swift */; };
+		EC641D6D2003C2B5D96FB053 /* QuizView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6DCFF64C23EC0ABBC5A34FB /* QuizView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F12BEE7EE0E039AF5CABE116 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7AEC322A1FB3D249E1014597 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9C09F2121280148740A7F174;
+			remoteInfo = HandballRulesQuiz;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0F3737E705BBE1F1135D1E54 /* SessionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionStore.swift; sourceTree = "<group>"; };
+		20532456FD64CAD231CE65AB /* zh-Hant */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hant"; path = "zh-Hant.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
+		2606BD29909D9FC309B22AF8 /* LocalizedStrings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalizedStrings.swift; sourceTree = "<group>"; };
+		28CDA4D2E0FAC96871DF311A /* RulebookSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RulebookSheetView.swift; sourceTree = "<group>"; };
+		46EE9C504525BBBC2C2AF923 /* Rulebook_Zh_hk.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Rulebook_Zh_hk.json; sourceTree = "<group>"; };
+		62B6F2911C8FB0C16182B33A /* HandballRulesQuizTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = HandballRulesQuizTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		6F13EB04CF3812C4435452D2 /* OptionRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OptionRowView.swift; sourceTree = "<group>"; };
+		72951486FAF133C04C574DCE /* zh-HK */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-HK"; path = "zh-HK.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
+		757C5EE35CC228DCAE89F541 /* HandballRulesQuizTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HandballRulesQuizTests.swift; sourceTree = "<group>"; };
+		89852BA2EC38FDF5E94571CF /* SettingsSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsSheetView.swift; sourceTree = "<group>"; };
+		90ACF5845E7B6DA202F424A8 /* QuestionBankLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestionBankLoader.swift; sourceTree = "<group>"; };
+		97F92D9808E768F2F2BD9A08 /* QuizModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizModels.swift; sourceTree = "<group>"; };
+		9BE41297ECD1C784F816A099 /* HandballRulesQuiz.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = HandballRulesQuiz.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9F3F4C62C78A50BF7AD01CC3 /* Rulebook_En.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Rulebook_En.json; sourceTree = "<group>"; };
+		B38DC758660C47F8F8B6C03D /* RuleSelectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RuleSelectionView.swift; sourceTree = "<group>"; };
+		B504DB89E621D02EEF7D87C1 /* Rules */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Rules; path = HandballRulesQuiz/Resources/Rules; sourceTree = SOURCE_ROOT; };
+		B7C0CF59C729F95934D069E1 /* RulebookStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RulebookStore.swift; sourceTree = "<group>"; };
+		CFA9F4D8D0D16712F6FF8F77 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		D30439E459D4FFE6851F757F /* RuleReferenceLocalizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RuleReferenceLocalizer.swift; sourceTree = "<group>"; };
+		D30FA9806554616CBFCF839C /* HandballRulesQuizApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HandballRulesQuizApp.swift; sourceTree = "<group>"; };
+		D6DCFF64C23EC0ABBC5A34FB /* QuizView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizView.swift; sourceTree = "<group>"; };
+		DAA1B399E69542AB8191B0D9 /* QuizViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizViewModel.swift; sourceTree = "<group>"; };
+		FD0F91677F6DCAC2B7ABB9B3 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0183EAEC025CF3C8842F90CC /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				2606BD29909D9FC309B22AF8 /* LocalizedStrings.swift */,
+				97F92D9808E768F2F2BD9A08 /* QuizModels.swift */,
+				D30439E459D4FFE6851F757F /* RuleReferenceLocalizer.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		0B988319548CFBA2D351C774 /* HandballRulesQuiz */ = {
+			isa = PBXGroup;
+			children = (
+				D30FA9806554616CBFCF839C /* HandballRulesQuizApp.swift */,
+				0183EAEC025CF3C8842F90CC /* Models */,
+				1970014EC378C4CE8439BBB4 /* Resources */,
+				CFAA5B5F4A13C49DB1138DFF /* Services */,
+				828C3DA2BFEA940BEEF4985B /* ViewModels */,
+				ED3F2A1A3262B1E20DA9EFAB /* Views */,
+			);
+			path = HandballRulesQuiz;
+			sourceTree = "<group>";
+		};
+		1970014EC378C4CE8439BBB4 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				FD0F91677F6DCAC2B7ABB9B3 /* Assets.xcassets */,
+				84F850D99379A052B16E147B /* InfoPlist.strings */,
+				E1B1D2A690839D139D457BBA /* Rulebook */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		48CCB86B98190CDB5F0ABE6B /* HandballRulesQuizTests */ = {
+			isa = PBXGroup;
+			children = (
+				757C5EE35CC228DCAE89F541 /* HandballRulesQuizTests.swift */,
+			);
+			path = HandballRulesQuizTests;
+			sourceTree = "<group>";
+		};
+		828C3DA2BFEA940BEEF4985B /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				DAA1B399E69542AB8191B0D9 /* QuizViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		A9E0EA9E742000D786F7D34F = {
+			isa = PBXGroup;
+			children = (
+				B504DB89E621D02EEF7D87C1 /* Rules */,
+				0B988319548CFBA2D351C774 /* HandballRulesQuiz */,
+				48CCB86B98190CDB5F0ABE6B /* HandballRulesQuizTests */,
+				EAB11B90AC18752077C85457 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CFAA5B5F4A13C49DB1138DFF /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				90ACF5845E7B6DA202F424A8 /* QuestionBankLoader.swift */,
+				B7C0CF59C729F95934D069E1 /* RulebookStore.swift */,
+				0F3737E705BBE1F1135D1E54 /* SessionStore.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		E1B1D2A690839D139D457BBA /* Rulebook */ = {
+			isa = PBXGroup;
+			children = (
+				9F3F4C62C78A50BF7AD01CC3 /* Rulebook_En.json */,
+				46EE9C504525BBBC2C2AF923 /* Rulebook_Zh_hk.json */,
+			);
+			path = Rulebook;
+			sourceTree = "<group>";
+		};
+		EAB11B90AC18752077C85457 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9BE41297ECD1C784F816A099 /* HandballRulesQuiz.app */,
+				62B6F2911C8FB0C16182B33A /* HandballRulesQuizTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		ED3F2A1A3262B1E20DA9EFAB /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				6F13EB04CF3812C4435452D2 /* OptionRowView.swift */,
+				D6DCFF64C23EC0ABBC5A34FB /* QuizView.swift */,
+				28CDA4D2E0FAC96871DF311A /* RulebookSheetView.swift */,
+				B38DC758660C47F8F8B6C03D /* RuleSelectionView.swift */,
+				89852BA2EC38FDF5E94571CF /* SettingsSheetView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		638E97049EFE51112DDB68D4 /* HandballRulesQuizTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FF86939D49D67917A8E5256D /* Build configuration list for PBXNativeTarget "HandballRulesQuizTests" */;
+			buildPhases = (
+				D5331440E42936A0144E2672 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9EE1AD7FCF09C6D13B97FBC9 /* PBXTargetDependency */,
+			);
+			name = HandballRulesQuizTests;
+			packageProductDependencies = (
+			);
+			productName = HandballRulesQuizTests;
+			productReference = 62B6F2911C8FB0C16182B33A /* HandballRulesQuizTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		9C09F2121280148740A7F174 /* HandballRulesQuiz */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 37733346D5EC8186535201E2 /* Build configuration list for PBXNativeTarget "HandballRulesQuiz" */;
+			buildPhases = (
+				FD6D7FD8DF7EE891062D7F83 /* Sources */,
+				2C4F9CB3A5F4AD5E024FBFE0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HandballRulesQuiz;
+			packageProductDependencies = (
+			);
+			productName = HandballRulesQuiz;
+			productReference = 9BE41297ECD1C784F816A099 /* HandballRulesQuiz.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7AEC322A1FB3D249E1014597 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					638E97049EFE51112DDB68D4 = {
+						DevelopmentTeam = Q29CCFMP4V;
+						ProvisioningStyle = Automatic;
+					};
+					9C09F2121280148740A7F174 = {
+						DevelopmentTeam = Q29CCFMP4V;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 861D84CACE2D2F21F26EA30C /* Build configuration list for PBXProject "HandballRulesQuiz" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+				"zh-HK",
+				"zh-Hant",
+			);
+			mainGroup = A9E0EA9E742000D786F7D34F;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = EAB11B90AC18752077C85457 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				9C09F2121280148740A7F174 /* HandballRulesQuiz */,
+				638E97049EFE51112DDB68D4 /* HandballRulesQuizTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2C4F9CB3A5F4AD5E024FBFE0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5E777718FB72150E54AC408F /* Assets.xcassets in Resources */,
+				76CF1E99186EF09AA6EE532F /* InfoPlist.strings in Resources */,
+				0488512009DC0FBA4CB758C4 /* Rulebook_En.json in Resources */,
+				7C793DD9D6CAB25123649D5A /* Rulebook_Zh_hk.json in Resources */,
+				04BDFEF33F57897F51D99409 /* Rules in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D5331440E42936A0144E2672 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DBF48D142EE3A71CCD24DB63 /* HandballRulesQuizTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FD6D7FD8DF7EE891062D7F83 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4B1FB6E9AFAB3E5F9B3CBAFB /* HandballRulesQuizApp.swift in Sources */,
+				10F1B8111FCC25C989509015 /* LocalizedStrings.swift in Sources */,
+				004DCDA64773D1AE031AE353 /* OptionRowView.swift in Sources */,
+				B818BDD2CE9A2DB2BD12AC1F /* QuestionBankLoader.swift in Sources */,
+				56141FE1152FE5E2BDF61676 /* QuizModels.swift in Sources */,
+				EC641D6D2003C2B5D96FB053 /* QuizView.swift in Sources */,
+				4BCBB0C63A600663C74037E0 /* QuizViewModel.swift in Sources */,
+				E0D34DF47FA31BDB8C178D06 /* RuleReferenceLocalizer.swift in Sources */,
+				0AC9E4CD901FF6F1DEEDE288 /* RuleSelectionView.swift in Sources */,
+				E109354EBB2336EF7E826486 /* RulebookSheetView.swift in Sources */,
+				5C12ADA00F46E3C3E025EDEA /* RulebookStore.swift in Sources */,
+				A9A835676A5D7C679B6EF09A /* SessionStore.swift in Sources */,
+				E922A12B4309BD7740FC5D81 /* SettingsSheetView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		9EE1AD7FCF09C6D13B97FBC9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9C09F2121280148740A7F174 /* HandballRulesQuiz */;
+			targetProxy = F12BEE7EE0E039AF5CABE116 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		84F850D99379A052B16E147B /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				CFA9F4D8D0D16712F6FF8F77 /* en */,
+				20532456FD64CAD231CE65AB /* zh-Hant */,
+				72951486FAF133C04C574DCE /* zh-HK */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		03D55F01B621E7D4BA9F1B0A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tanjt107.handballrulesquiz.tests;
+				SDKROOT = iphoneos;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HandballRulesQuiz.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/HandballRulesQuiz";
+			};
+			name = Release;
+		};
+		155612746E9A1CD48586E906 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = Q29CCFMP4V;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		9183CEBBB4F1A53606B57FA2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Handball Quiz";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tanjt107.handballrulesquiz;
+				PRODUCT_NAME = HandballRulesQuiz;
+				SDKROOT = iphoneos;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		BD3B9A0D9D24052821A7625F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Handball Quiz";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tanjt107.handballrulesquiz;
+				PRODUCT_NAME = HandballRulesQuiz;
+				SDKROOT = iphoneos;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		C4BB81A8B57294B803D38B08 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tanjt107.handballrulesquiz.tests;
+				SDKROOT = iphoneos;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HandballRulesQuiz.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/HandballRulesQuiz";
+			};
+			name = Debug;
+		};
+		C604907FC6E301460A9A66FB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = Q29CCFMP4V;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		37733346D5EC8186535201E2 /* Build configuration list for PBXNativeTarget "HandballRulesQuiz" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9183CEBBB4F1A53606B57FA2 /* Debug */,
+				BD3B9A0D9D24052821A7625F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		861D84CACE2D2F21F26EA30C /* Build configuration list for PBXProject "HandballRulesQuiz" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				155612746E9A1CD48586E906 /* Debug */,
+				C604907FC6E301460A9A66FB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FF86939D49D67917A8E5256D /* Build configuration list for PBXNativeTarget "HandballRulesQuizTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C4BB81A8B57294B803D38B08 /* Debug */,
+				03D55F01B621E7D4BA9F1B0A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 7AEC322A1FB3D249E1014597 /* Project object */;
+}

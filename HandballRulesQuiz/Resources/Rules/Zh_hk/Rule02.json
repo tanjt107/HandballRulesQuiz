@@ -1,0 +1,2031 @@
+{
+  "RuleNumber": "2",
+  "Name": "比賽時間、完場訊號及暫停",
+  "Questions": [
+    {
+      "QuestionNumber": "2.1",
+      "Phrase": "白隊守門員1號封擋射門後，球飛出外底線，比賽的自動完場訊號隨即響起。裁判確認訊號提早了五分鐘，當時球員仍在比賽場地，應按下列哪種情況恢復比賽？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "白隊守門員球",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "白隊自由球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "不需鳴哨",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "鳴哨後",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "2:7",
+        "12:1",
+        "15:5b"
+      ]
+    },
+    {
+      "QuestionNumber": "2.2",
+      "Phrase": "半場自動完場訊號響起後，裁判立即確認完場訊號提早了一分鐘。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "下半場延長一分鐘",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "提前結束的一分鐘不作補回",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "於下半場開始時，先按上半場的場地位置比賽一分鐘；然後交換場地，正常進行下半場比賽",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "讓球員留在場內，繼續比賽剩餘的一分鐘",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "2:7"
+      ]
+    },
+    {
+      "QuestionNumber": "2.3",
+      "Phrase": "白隊11號射門，黑隊守門員1號把球接住。就在此時，比賽的自動完場訊號響起，裁判向計時員指出，下半場比賽應還有30秒，當時所有球員仍在場內，比賽應如何恢復？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "黑隊自由球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "黑隊守門員球",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "白隊自由球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "鳴哨後",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "不需鳴哨",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "2:7",
+        "12:1",
+        "15:5b"
+      ]
+    },
+    {
+      "QuestionNumber": "2.4",
+      "Phrase": "白隊準備執行完場訊號後的自由球。此時，白隊3號及白隊4號先後離開比賽場地返回替補區，而白隊5號及白隊6號緊接進入比賽場地內。下列哪些句子是正確的？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "計時員鳴哨，指出白隊替補犯規",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "白隊4號替補犯規，被判退場2分鐘",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "白隊6號替補犯規，被判退場2分鐘",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "沒有違規，計時員毋須鳴哨",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "白隊自由球",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "f",
+          "Phrase": "黑隊自由球",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "2:5",
+        "4:5",
+        "16:3a"
+      ]
+    },
+    {
+      "QuestionNumber": "2.5",
+      "Phrase": "比賽結束前，黑隊擲自由球直接射門，就在球將要進入球門時，自動完場訊號響起。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "比賽結束",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "不需鳴哨，黑隊重擲自由球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "鳴哨後，黑隊重擲自由球",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "黑隊七米球",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "2:4",
+        "15:5"
+      ]
+    },
+    {
+      "QuestionNumber": "2.6",
+      "Phrase": "在比賽將要結束前，黑隊2號在白隊禁區線處接球並擁有明顯得分機會，他嘗試射門但被對方犯規阻止。在球離開黑隊2號的手前，自動完場訊號響起。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "比賽結束",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "黑隊自由球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "黑隊七米球",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "比賽結束，在比賽記錄表中說明",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "2:4",
+        "14:1a"
+      ]
+    },
+    {
+      "QuestionNumber": "2.7",
+      "Phrase": "上半場即將結束時，白隊仍須執行一個七米球。白隊9號擲七米球，球擊中橫樑後，彈中位於球門前約3米的守門員背部再進入球門。就在球從橫樑彈向守門員背部的一刻，自動完場訊號響起。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "得分",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "重擲七米球",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "中場休息，無需處理",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "2:4"
+      ]
+    },
+    {
+      "QuestionNumber": "2.8",
+      "Phrase": "比賽時間結束後仍須執行一個七米球，裁判須等待擲球的即時結果，然後應由哪位裁判鳴哨結束比賽？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "第一裁判",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "兩位裁判中的任何一位",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "場內裁判",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "底線裁判",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "2:4"
+      ]
+    },
+    {
+      "QuestionNumber": "2.9",
+      "Phrase": "比賽由何時開始？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "第一裁判鳴哨時",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "球離開擲球球員的手時",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "計時員按下計時器時",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "場內裁判鳴哨開球時",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "2:3"
+      ]
+    },
+    {
+      "QuestionNumber": "2.10",
+      "Phrase": "若採用擲七米球決勝時，誰決定應使用哪方球門？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "擲毫之勝方",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "擲毫之負方",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "執法裁判",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "第一裁判",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "2:2",
+        "comments"
+      ]
+    },
+    {
+      "QuestionNumber": "2.11",
+      "Phrase": "完場訊號發出後，黑隊仍須執行自由球。在執行擲球前，白隊8號及白隊9號同時離開比賽場地，分別先後由白隊10號及白隊11號補上。下列哪些句子是正確的？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "計時員鳴哨並知會裁判白隊替補犯規",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "白隊10號替補犯規，退場2分鐘",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "白隊11號替補犯規，退場2分鐘",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "沒有違規，計時員毋須鳴哨",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "白隊11號需返回替補區，白隊8號或白隊9號可返回場內",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "2:5",
+        "4:5",
+        "16:3a"
+      ]
+    },
+    {
+      "QuestionNumber": "2.12",
+      "Phrase": "上半場完結前，白隊7號刻意襲擊黑隊5號以破壞其明顯得分機會。在裁判鳴哨前，自動完場訊號已經響起。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "上半場結束，不對白隊7號作漸進處罰",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "上半場結束，毋須判自由球或七米球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "取消白隊7號資格及作出書面報告（裁判出示紅牌及藍牌）",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "黑隊七米球",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "取消白隊7號資格（裁判出示紅牌）",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "2:4",
+        "8:10a",
+        "14:1a",
+        "16:6b"
+      ]
+    },
+    {
+      "QuestionNumber": "2.13",
+      "Phrase": "直至什麼時候，裁判可改判一個「入球」為無效？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "在開球的哨子吹響之前",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "在完場訊號發出之前",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "如入球是在計時員中斷比賽後射入，即使在察覺中斷前已經開球，仍必須判該入球無效",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "不可能更改判決",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "2:9 comment",
+        "9:2"
+      ]
+    },
+    {
+      "QuestionNumber": "2.14",
+      "Phrase": "裁判判白隊得界外球；這時，白隊球隊職員代表要求隊暫停。下列哪些句子是正確的？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "由於球不是在比賽狀態，不可給予隊暫停",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "計時員鳴哨，停錶，展示手號15",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "裁判確認白隊隊暫停",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "記錄員在記錄表上登記隊暫停",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "2:9",
+        "Clarification 3"
+      ]
+    },
+    {
+      "QuestionNumber": "2.15",
+      "Phrase": "下列哪些情況，裁判必須鳴哨暫停？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "七米球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "退場2分鐘",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "外來的影響",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "取消資格時",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "2:8",
+        "Clarification 2"
+      ]
+    },
+    {
+      "QuestionNumber": "2.16",
+      "Phrase": "白隊9號射門，黑隊守門員12號把球接住。這時，計時員鳴哨結束比賽。裁判向計時員指出下半場比賽時間還有30秒，雙方所有隊員還在場內。比賽應如何繼續？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "黑隊自由球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "黑隊守門員球",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "白隊自由球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "需要鳴哨擲球",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "2:7",
+        "15:5b"
+      ]
+    },
+    {
+      "QuestionNumber": "2.17",
+      "Phrase": "常規比賽時間結束，比分為20:20，比賽必須定出勝負時，下列哪些做法是正確的？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "加時比賽前，休息一分鐘",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "加時比賽前，休息五分鐘",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "加時半場時，休息一分鐘",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "加時半場時，休息五分鐘",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "2:2"
+      ]
+    },
+    {
+      "QuestionNumber": "2.18",
+      "Phrase": "下列哪些情況必須暫停？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "退場2分鐘",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "自由球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "消極比賽",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "替補犯規",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "警告",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "f",
+          "Phrase": "界外球",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "2:8",
+        "4:5"
+      ]
+    },
+    {
+      "QuestionNumber": "2.19",
+      "Phrase": "在加時後仍是打和的情況下，誰沒有資格參與擲七米球決勝？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "加時比賽剛結束時，侮辱裁判的球員",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "守門員",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "加時結束時，還沒完成被判退場2分鐘判罰的球員",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "被取消資格的球員",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "於球場內接受治理且其球隊尚未完成3次進攻的球員",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "2:2 comment",
+        "4:11",
+        "16:5",
+        "16:6b",
+        "16:10"
+      ]
+    },
+    {
+      "QuestionNumber": "2.20",
+      "Phrase": "比賽完場前5秒，白隊守門員12號擋了一次射門，球擊中禁區上空的天花板。就在黑隊擲界外球之前，自動完場訊號響起。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "鳴哨後，黑隊擲界外球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "暫停",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "比賽結束",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "等待界外球的結果，其後比賽結束",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "2:3",
+        "2:4",
+        "11:1"
+      ]
+    },
+    {
+      "QuestionNumber": "2.21",
+      "Phrase": "黑隊8號曾被警告，在隊暫停期間，他坐在替補席上不君子地批評裁判。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "取消黑隊8號資格（裁判出示紅牌）",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "黑隊8號退場2分鐘",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "警告黑隊8號",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "不作處理",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "隊暫停後，比賽重新開始時，黑隊場內減少一名球員2分鐘",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "2:8",
+        "8:7a",
+        "16:3d"
+      ]
+    },
+    {
+      "QuestionNumber": "2.22",
+      "Phrase": "誰有資格參與擲七米球決勝？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "所有登記在記錄表上的球員",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "沒有被取消資格的球員",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "加時比賽結束時未有正被罰退場2分鐘的球員",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "得到裁判批准的球員",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "2:2 comment",
+        "16:5"
+      ]
+    },
+    {
+      "QuestionNumber": "2.23",
+      "Phrase": "自動完場訊號響起後仍須執行自由球。黑隊9號站在正確位置上，將球射向白隊球門。當球離開黑隊9號的手後，計時員鳴哨，白隊守門員1號沒法擋球，球便進入球門內。計時員告知裁判，執行自由球時在場內防守的白隊7號，是在自由球擲出之前進場替補白隊6號的。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "白隊7號退場2分鐘",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "取消白隊7號資格（裁判出示紅牌）",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "黑隊得分",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "黑隊七米球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "鳴哨後黑隊重擲自由球",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "2:4",
+        "2:5",
+        "2:9 comment",
+        "4:5",
+        "9:1",
+        "paragraph 3"
+      ]
+    },
+    {
+      "QuestionNumber": "2.24",
+      "Phrase": "加時後，比賽仍然賽和；根據章則要求，須擲七米球決勝。白隊7號在最後一次加時比賽進行至第9分鐘時被判罰退場2分鐘。白隊球隊職員代表指派白隊7號參加擲七米球決勝。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "允許白隊7號參加七米球決勝",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "不允許白隊7號參加七米球決勝",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "2:2 comment",
+        "16:3d"
+      ]
+    },
+    {
+      "QuestionNumber": "2.25",
+      "Phrase": "什麼時候必須暫停？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "球隊職員被罰退場2分鐘時",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "球員第三次被罰退場2分鐘時",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "重複犯不君子行為後",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "裁判之間需要商議時",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "犯嚴重不君子行為後",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "f",
+          "Phrase": "球隊職員被出示黃牌後",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "2:8"
+      ]
+    },
+    {
+      "QuestionNumber": "2.26",
+      "Phrase": "上半場比賽即將結束，白隊7號襲擊黑隊5號，並破壞一次明顯得分機會；在裁判鳴哨前，自動完場訊號響起。如何處理？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "上半場比賽結束，不作進一步處理",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "取消白隊7號資格，無須作出書面報告（裁判出示紅牌）",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "黑隊七米球",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "黑隊自由球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "取消白隊7號資格，作出書面報告（裁判出示紅牌及藍牌）",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "f",
+          "Phrase": "下半場開始時，白隊場內減少一名球員2分鐘",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "2:4",
+        "8:6",
+        "14:1a",
+        "16:6a"
+      ]
+    },
+    {
+      "QuestionNumber": "2.27",
+      "Phrase": "下列哪些球員，在半場完場訊號發出後仍須執行自由球時，可被替補？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "兩隊所有球員",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "只有防守隊隊員",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "只有進攻隊隊員",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "只容許進攻隊替補一名球員",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "如在完場訊號發出時防守隊沒有守門員，允許防守隊以一名守門員替補一名場內球員",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "2:5"
+      ]
+    },
+    {
+      "QuestionNumber": "2.28",
+      "Phrase": "完場訊號發出後需要執行自由球時，球員應在哪些位置上？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "擲球者的所有隊友必須位於對方自由球線外",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "擲球者的所有隊友須位於己方半場內",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "對方球員須距離擲球者3米或站在己方禁區線處",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "擲球者的所有隊友須距離擲球者最少3米",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "擲球者的所有隊友可與擲球者一起站在對方自由球線處",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "2:5",
+        "13:8"
+      ]
+    },
+    {
+      "QuestionNumber": "2.29",
+      "Phrase": "白隊7號傳球給白隊8號，計時員在這刻鳴哨給白隊隊暫停。裁判及球員都聽不到這訊號，白隊8號傳球給白隊10號造成明顯得分機會，黑隊5號違規截停白隊10號。裁判判給白隊七米球及黑隊5號退場2分鐘。這時，裁判才知悉計時員因球隊要求隊暫停而曾經鳴哨。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "白隊七米球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "黑隊5號退場2分鐘",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "白隊隊暫停",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "黑隊守門員球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "鳴哨恢復比賽",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "f",
+          "Phrase": "白隊於計時員鳴哨時白隊7號的位置擲自由球恢復比賽",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "2:9",
+        "2:9 comment",
+        "13:4a",
+        "15:5b",
+        "Clarification 3",
+        "paragraph 10"
+      ]
+    },
+    {
+      "QuestionNumber": "2.30",
+      "Phrase": "上半場比賽提早了一分鐘結束，雙方都沒有控球，也沒有球員犯規，球在比賽場區的地上，雙方球員仍在場內。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "剩下一分鐘不作比賽",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "中場休息前，先完成剩餘的一分鐘比賽",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "中場休息後，下半場開始前，先完成上半場的一分鐘比賽",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "下半場比賽，增加一分鐘",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "以擲毫決定恢復一分鐘比賽時由哪隊控球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "f",
+          "Phrase": "由最後控球的球隊擲球，恢復比賽",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "2:7",
+        "13:4b"
+      ]
+    },
+    {
+      "QuestionNumber": "2.31",
+      "Phrase": "上半場比賽提早了一分鐘結束，雙方都沒有犯規，球位於禁區上空，訊號響後，守門員接住球，雙方球員仍在場內。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "剩下一分鐘不作比賽",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "中場休息前，先完成剩餘的一分鐘比賽",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "中場休息後，下半場比賽前，先完成上半場的一分鐘比賽",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "下半場比賽，增加一分鐘",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "由比賽中斷前，最後控球的球隊擲球恢復比賽",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "f",
+          "Phrase": "以擲守門員球恢復比賽",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "2:7",
+        "13:4a"
+      ]
+    },
+    {
+      "QuestionNumber": "2.32",
+      "Phrase": "上半場比賽提早了一分鐘結束，雙方都沒有犯規，球位於禁區上空，訊號響後，球越出外底線，雙方球員仍在場內。如何處理？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "剩下一分鐘不作比賽",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "中場休息前，先完成剩餘的一分鐘比賽",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "中場休息後，下半場開始前，先完成上半場的一分鐘比賽",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "下半場比賽，增加一分鐘",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "由比賽中斷前，最後控球的球隊擲球恢復比賽",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "f",
+          "Phrase": "以擲守門員球恢復比賽",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "2:7",
+        "13:4b"
+      ]
+    },
+    {
+      "QuestionNumber": "2.33",
+      "Phrase": "白隊射門得分後，黑隊想盡快開球；因此，黑隊5號快速地運球跑向中線，當運球經過白隊3號時，白隊3號張開手掌撥走黑隊5號的球，使球擊中黑隊5號的腳，滾過中線遠離至白隊半場。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "暫停",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "黑隊開球",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "漸進處罰白隊3號",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "白隊自由球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "直接判罰白隊3號退場2分鐘",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "2:8",
+        "8:8g",
+        "15:9",
+        "16:1b",
+        "Clarification 2c"
+      ]
+    },
+    {
+      "QuestionNumber": "2.34",
+      "Phrase": "下列哪些情況不是必須暫停的？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "球遠離比賽場地時",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "計時員鳴哨時",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "懷疑球員可能受傷時",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "當裁判出現不同方向的判決時",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "守門員替補一名場內球員擲守門員球",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "2:8",
+        "Clarification 2"
+      ]
+    },
+    {
+      "QuestionNumber": "2.35",
+      "Phrase": "誰有資格要求隊暫停？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "任何一位球隊職員",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "球員",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "只有球隊職員代表",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "隊長",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "Clarification 3"
+      ]
+    },
+    {
+      "QuestionNumber": "2.36",
+      "Phrase": "關於「隊暫停」，下列哪些說法是正確的？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "只能由球隊職員代表提出申請隊暫停",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "當對隊控球時要求隊暫停，計時員必須將綠咭退還給申請隊暫停的球隊職員",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "隊暫停的一分鐘時間由計時員鳴哨開始計算",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "隊暫停期間的犯規，與比賽進行時的犯規相同處理",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "隊暫停後，總是由提出隊暫停的隊伍擲球恢復比賽",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "2:10",
+        "Clarification 3"
+      ]
+    },
+    {
+      "QuestionNumber": "2.37",
+      "Phrase": "白隊控球時，黑隊球隊職員C將綠咭放在計時員前的記錄檯上，申請隊暫停。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "把綠咭豎立在記錄檯上",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "待黑隊控球時，計時員便立即鳴哨",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "計時員將綠咭退還黑隊球隊職員",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "只有球隊職員代表才有資格要求隊暫停",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "2:10",
+        "Clarification 3"
+      ]
+    },
+    {
+      "QuestionNumber": "2.38",
+      "Phrase": "黑隊3號作出射門，球未有觸及任何球員而停在禁區地面上。這時，黑隊球隊職員代表要求隊暫停。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "計時員鳴哨，同時停止計時器，並向裁判指出黑隊要求隊暫停",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "計時員退還綠咭給黑隊球隊職員代表",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "由黑隊擲自由球恢復比賽",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "白隊守門員球",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "6:5",
+        "Clarification 3"
+      ]
+    },
+    {
+      "QuestionNumber": "2.39",
+      "Phrase": "白隊守門員1號將球傳給在黑隊禁區附近獨自面對黑隊守門員12號的白隊8號，就在白隊8號接球前，計時員鳴哨，因為白隊球隊職員A在這一刻要求隊暫停。應如何繼續比賽？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "白隊在白隊禁區外擲自由球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "白隊在白隊替補區處擲自由球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "白隊七米球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "白隊在黑隊自由球線處擲自由球",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "Clarification 3"
+      ]
+    },
+    {
+      "QuestionNumber": "2.40",
+      "Phrase": "白隊4號擋住黑隊11號的射門，球觸及禁區上空的天花板；緊接着，黑隊球隊職員A將綠咭放在計時員面前的記錄檯上。如何處理？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "立即給予黑隊隊暫停",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "因為球觸及天花板，故不能給予黑隊隊暫停",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "因為恢復比賽時由白隊控球，故不能給予黑隊隊暫停",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "給予黑隊隊暫停，但要在比賽恢復之後",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "2:8",
+        "2:10",
+        "Clarification 3"
+      ]
+    },
+    {
+      "QuestionNumber": "2.41",
+      "Phrase": "白隊控球，要求隊暫停；由於場地噪音影響，裁判沒有聽到計時員的鳴哨。過了10秒鐘後，當黑隊控球時，裁判才聽到了計時員的哨音。如何處理？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "給予隊暫停",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "由黑隊擲自由球恢復比賽",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "不給予隊暫停",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "由白隊擲自由球恢復比賽",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "2:8",
+        "2:9 comment",
+        "Clarification 3"
+      ]
+    },
+    {
+      "QuestionNumber": "2.42",
+      "Phrase": "比賽進行到78:00時，白隊7號被罰退場2分鐘；比賽以和局結束並需要擲七米球決勝。球隊職員代表派白隊7號擲七米球並射門得分。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "得分有效，白隊7號具備參賽資格",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "得分無效，白隊7號不具備參賽資格",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "該次擲球視作射失",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "取消白隊7號資格",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "2:2 comment"
+      ]
+    },
+    {
+      "QuestionNumber": "2.43",
+      "Phrase": "比賽進行到55:00時，白隊球隊職員代表要求第二次隊暫停。在59:00時，該球隊職員代表要求第三次隊暫停。如何處理？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "給予隊暫停",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "不可給予隊暫停",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "2:10",
+        "Clarification 3"
+      ]
+    },
+    {
+      "QuestionNumber": "2.44",
+      "Phrase": "白隊進攻，白隊球隊職員A要求隊暫停，將綠咭放在計時員前的記錄檯上。這時，白隊4號射門得分，在球越過球門線後，計時員鳴哨。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "白隊得分",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "得分無效，因為白隊要求隊暫停",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "給予白隊隊暫停",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "不給予白隊隊暫停，因為白隊已經失去控球權",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "將綠咭退還給球隊",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "f",
+          "Phrase": "黑隊開球",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "2:10",
+        "Clarification 3"
+      ]
+    },
+    {
+      "QuestionNumber": "2.45",
+      "Phrase": "白隊在55:10時使用了第二次隊暫停。比賽進行到59:25，白隊控球，白隊球隊職員A將綠咭放在計時員前的記錄檯上，要求第三次隊暫停。計時員鳴哨，同時停止計時器，並向裁判示意給予白隊隊暫停。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "給予白隊隊暫停",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "不給予隊暫停",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "漸進處罰白隊球隊職員A",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "由白隊擲自由球恢復比賽",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "由黑隊擲自由球恢復比賽",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "Clarification 3",
+        "2:10"
+      ]
+    },
+    {
+      "QuestionNumber": "2.46",
+      "Phrase": "白隊要求隊暫停。白隊球隊職員A將綠咭放在計時員前的記錄檯上。這時，白隊9號射門，球在空中時，計時員鳴哨，隨後黑隊守門員12號接住了球。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "不給予隊暫停，因為白隊已經失去控球權",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "給予白隊隊暫停",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "計時員將綠咭退還給白隊",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "由黑隊擲守門員球恢復比賽",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "由白隊擲自由球恢復比賽",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "2:10",
+        "13:4",
+        "Clarification 3"
+      ]
+    },
+    {
+      "QuestionNumber": "2.47",
+      "Phrase": "白隊要求隊暫停。白隊球隊職員A將綠咭放在計時員前的記錄檯上。在計時員鳴哨前，白隊9號射門，黑隊守門員12號擋了球後，球在禁區內滾動時，計時員鳴哨。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "不給予隊暫停，因為白隊已經失去控球權",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "給予白隊隊暫停",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "計時員將綠咭退還給白隊",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "由黑隊擲守門員球恢復比賽",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "由白隊擲自由球恢復比賽",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "f",
+          "Phrase": "由黑隊擲自由球恢復比賽",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "2:10",
+        "6:5",
+        "Clarification 3"
+      ]
+    },
+    {
+      "QuestionNumber": "2.48",
+      "Phrase": "白隊要求隊暫停。白隊球隊職員A將綠咭放在計時員前的記錄檯上。在計時員鳴哨前，白隊9號射門，黑隊守門員12號擋了球後，球反彈在禁區上空時，計時員鳴哨。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "不給予隊暫停，因為白隊已經失去控球權",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "給予白隊隊暫停",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "計時員將綠咭退還給白隊",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "由黑隊擲守門員球恢復比賽",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "由白隊擲自由球恢復比賽",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "f",
+          "Phrase": "由黑隊擲自由球恢復比賽",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "2:10",
+        "13:4",
+        "Clarification 3"
+      ]
+    },
+    {
+      "QuestionNumber": "2.49",
+      "Phrase": "白隊要求隊暫停。白隊球隊職員A將綠咭放在計時員前的記錄檯上。在計時員為隊暫停鳴哨前，白隊11號進攻犯規；在裁判鳴哨判進攻犯規前，計時員鳴哨。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "裁判判決不給予隊暫停，因為進攻犯規發生在計時員為隊暫停鳴哨之前",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "給予白隊隊暫停",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "計時員將綠咭退還給白隊",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "由黑隊擲自由球恢復比賽",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "由白隊擲自由球恢復比賽",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "2:10",
+        "Clarification 3",
+        "in connection with 2:4"
+      ]
+    },
+    {
+      "QuestionNumber": "2.50",
+      "Phrase": "比賽使用電子隊暫停系統，白隊在55:10時使用了第二次隊暫停。在59:35，白隊球隊職員A想要申請第三次隊暫停並按下隊暫停按鈕。比賽仍在進行中，白隊擁有球權。計時器訊號響起並且計時器停止。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "白隊隊暫停",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "不給予隊暫停",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "漸進處罰白隊球隊職員A",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "由白隊擲自由球恢復比賽",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "由黑隊擲自由球恢復比賽",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "f",
+          "Phrase": "黑隊可以選擇自由球或七米球恢復比賽",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "2:10",
+        "Clarification 3",
+        "Electronic Team Time-out Regulations"
+      ]
+    },
+    {
+      "QuestionNumber": "2.51",
+      "Phrase": "比賽使用電子隊暫停系統。58:40時，白隊控球，白隊7號進攻犯規。在裁判鳴哨之前，因白隊球隊職員A按下隊暫停按鈕要求隊暫停，計時器訊號響起，接着裁判鳴哨判白隊7號進攻犯規。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "不給予白隊隊暫停，因為白隊已經失去控球權",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "白隊隊暫停",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "白隊失去一次隊暫停",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "由黑隊擲自由球恢復比賽",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "由白隊擲自由球恢復比賽",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "f",
+          "Phrase": "由黑隊擲七米球恢復比賽",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "g",
+          "Phrase": "黑隊可以選擇自由球或七米球恢復比賽",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "h",
+          "Phrase": "漸進處罰白隊球隊職員A",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "2:10",
+        "Clarification 3",
+        "Electronic Team Time-out Regulations"
+      ]
+    },
+    {
+      "QuestionNumber": "2.52",
+      "Phrase": "比賽使用電子隊暫停系統。在上半場29:50時，白隊9號射門被黑隊守門員12號封擋，球反彈在禁區上空。此時，黑隊球隊職員A按下隊暫停按鈕要求隊暫停，計時器訊號隨即響起。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "不給予黑隊隊暫停，因為黑隊並未控球",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "黑隊隊暫停",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "黑隊失去一次隊暫停",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "由黑隊擲守門員球恢復比賽",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "由白隊擲自由球恢復比賽",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "f",
+          "Phrase": "由黑隊擲自由球恢復比賽",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "g",
+          "Phrase": "白隊可以選擇自由球或七米球恢復比賽",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "h",
+          "Phrase": "由白隊擲七米球恢復比賽",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "i",
+          "Phrase": "漸進處罰黑隊球隊職員A",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "2:10",
+        "Clarification 3",
+        "Electronic Team Time-out Regulations"
+      ]
+    },
+    {
+      "QuestionNumber": "2.53",
+      "Phrase": "黑隊進攻，裁判出示消極比賽警告手號。兩次傳球後，技術代表因為黑隊球隊職員A要求隊暫停而鳴哨。裁判和球員都沒有聽到哨聲，比賽繼續。黑隊第四次傳球給有明顯得分機會的翼鋒球員，翼鋒跳起射門時被白隊4號推了一下，失去部分身體平衡，守門員擋了射門。這時裁判和球員才意識到技術代表因隊暫停要求而中斷了比賽。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "黑隊隊暫停",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "由黑隊擲自由球恢復比賽",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "由黑隊擲七米球恢復比賽",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "白隊4號退場2分鐘",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "不用處罰",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "f",
+          "Phrase": "警告手號繼續有效——黑隊已經傳球兩次",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "g",
+          "Phrase": "警告手號繼續有效——黑隊已經傳球四次",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "h",
+          "Phrase": "警告手號不再有效，因為白隊4號被罰退場2分鐘",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "2:9 comment",
+        "2:10",
+        "Clarification 3 and 4"
+      ]
+    },
+    {
+      "QuestionNumber": "2.54",
+      "Phrase": "白隊射門，黑隊守門員1號擋出射門的球，球在禁區內彈跳。這時白隊球隊職員A將綠咭放在計時員前的記錄檯上要求隊暫停，計時員鳴哨時球仍在禁區內彈跳，但球離獨自站在禁區外的白隊13號非常近。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "白隊隊暫停",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "不給予隊暫停，退還綠咭給白隊球隊職員A",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "白隊自由球",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "黑隊守門員球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "黑隊自由球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "f",
+          "Phrase": "白隊七米球",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "2:10",
+        "13:4a-b",
+        "Clarification 3"
+      ]
+    },
+    {
+      "QuestionNumber": "2.55",
+      "Phrase": "（使用電子隊暫停系統）。白隊進攻，比分為31:31。比賽尚餘20秒時，白隊7號射門得分。黑隊球隊職員A跑到記錄檯前準備按下隊暫停按鈕申請隊暫停，但在球隊職員A按下隊暫停按鈕之前，黑隊10號從替補席起身，在黑隊開球前搶先按下了隊暫停按鈕。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "給予黑隊隊暫停",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "不給予黑隊隊暫停",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "由黑隊開球恢復比賽",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "由白隊擲自由球恢復比賽",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "由白隊擲七米球恢復比賽",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "f",
+          "Phrase": "白隊球隊職員A可以選擇七米球或自由球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "g",
+          "Phrase": "漸進處罰黑隊球隊職員A",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "h",
+          "Phrase": "黑隊10號退場2分鐘",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "i",
+          "Phrase": "取消黑隊10號資格，無須作出書面報告（裁判出示紅牌）",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "j",
+          "Phrase": "黑隊失去一次隊暫停",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "2:10",
+        "Clarification 3",
+        "Electronic Team Time-out Regulations"
+      ]
+    },
+    {
+      "QuestionNumber": "2.56",
+      "Phrase": "比賽可以使用視像重播（VR），並使用電子隊暫停系統。比賽尚餘20秒時，白隊7號持球跑動，裁判鳴哨判走步犯規。白隊7號在放球前握球約2秒。就在黑隊4號拾起球時，黑隊球隊職員B按下隊暫停按鈕要求隊暫停。裁判決定使用視像重播（VR），檢查是否違反規則8:11a。於視像重播（VR）中發現，白隊7號其實只走了三步。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "可以使用視像重播（VR）",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "黑隊隊暫停立即開始",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "隊暫停的判決推遲至視像重播（VR）後",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "暫停",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "視像重播（VR）後，給予黑隊隊暫停",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "f",
+          "Phrase": "視像重播（VR）後，不給予黑隊隊暫停",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "g",
+          "Phrase": "取消白隊7號資格，無須作出書面報告（裁判出示紅牌）",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "h",
+          "Phrase": "白隊7號退場2分鐘",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "i",
+          "Phrase": "由黑隊擲自由球恢復比賽",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "j",
+          "Phrase": "由黑隊擲七米球恢復比賽",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "k",
+          "Phrase": "由白隊擲自由球恢復比賽",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "l",
+          "Phrase": "黑隊失去一次隊暫停",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "m",
+          "Phrase": "漸進處罰黑隊球隊職員B",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "2:8",
+        "2:9",
+        "clarification no. 3",
+        "17:13",
+        "Electronic Team Time-Out Regulations",
+        "Video Replay Regulations"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,833 @@
+{
+  "RuleNumber": "16",
+  "Name": "罰則",
+  "Questions": [
+    {
+      "QuestionNumber": "16.1",
+      "Phrase": "白隊球隊職員B因抗議而被判退場2分鐘。在恢復比賽前，他再次抗議而被判取消資格。如何處理？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "白隊場內減少兩名球員2分鐘",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "白隊場內減少一名球員4分鐘",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "白隊場內減少一名球員2分鐘",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "16:9"
+      ]
+    },
+    {
+      "QuestionNumber": "16.2",
+      "Phrase": "白隊8號由於推人被判退場2分鐘，他走過去辱罵裁判：「你這個蠢材、白痴，你永遠都學不會！」在離開球場前還向裁判臉上吐口水。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "取消白隊8號資格，白隊場內減少一名球員4分鐘（裁判出示紅牌）",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "取消白隊8號資格，白隊場內減少兩名球員2分鐘（裁判出示紅牌）",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "取消白隊8號資格，白隊場內減少一名球員4分鐘，並作出書面報告（裁判出示紅牌及藍牌）",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "取消白隊8號資格，白隊場內減少兩名球員2分鐘，並作出書面報告（裁判出示紅牌及藍牌）",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "8:10a",
+        "16:6b",
+        "16:9c"
+      ]
+    },
+    {
+      "QuestionNumber": "16.3",
+      "Phrase": "一場比賽中，一隊的球隊職員最多可有多少次警告？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "沒有（0次）",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "一次",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "兩次",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "三次",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "16:1 comment"
+      ]
+    },
+    {
+      "QuestionNumber": "16.4",
+      "Phrase": "球員被罰退場2分鐘，受罰時間是由何時開始計算？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "裁判出示退場2分鐘的手號時",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "受罰球員越過邊線時",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "裁判鳴哨恢復比賽時",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "計時員啟動計時器時",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "16:5"
+      ]
+    },
+    {
+      "QuestionNumber": "16.5",
+      "Phrase": "球員被罰退場時，裁判應向誰出示手號？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "受罰球員、計時員和記錄員",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "球隊職員代表和計時員",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "計時員和記錄員",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "受罰球員、球隊職員代表和記錄員",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "16:4"
+      ]
+    },
+    {
+      "QuestionNumber": "16.6",
+      "Phrase": "黑隊5號已兩次被罰退場2分鐘，一次是因為犯規被漸進處罰，另一次是判對方擲自由球時將球擲走。現在他又犯了球隊的第二次替補犯規，並在比賽恢復前又作出極端不君子行為。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "黑隊5號退場2分鐘",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "取消黑隊5號資格，作出書面報告（裁判出示紅牌及藍牌），黑隊場內減少一名球員4分鐘",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "取消黑隊5號資格，作出書面報告（裁判出示紅牌及藍牌），黑隊場內減少兩名球員2分鐘",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "4:5",
+        "8:10a",
+        "16:3a",
+        "16:6B",
+        "16:6d",
+        "16:9b"
+      ]
+    },
+    {
+      "QuestionNumber": "16.7",
+      "Phrase": "白隊5號因犯規被判退場2分鐘，在離開球場時他辱罵裁判，裁判因此向他出示紅牌，白隊5號因而感到憤怒並擊打其中一名裁判。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "作出書面報告（裁判出示藍牌）",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "白隊場內減少一名球員2分鐘",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "白隊場內減少兩名球員2分鐘",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "白隊場內減少一名球員4分鐘",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "8:10a",
+        "16:6b 16:9c"
+      ]
+    },
+    {
+      "QuestionNumber": "16.8",
+      "Phrase": "白隊7號由於犯規而被判退場2分鐘，在比賽恢復前，他對裁判說：「你一定是盲的，白痴！」如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "白隊7號加罰另一次退場2分鐘",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "取消白隊7號資格，無須作出書面報告（裁判出示紅牌）",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "白隊場內減少兩名球員2分鐘",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "白隊場內減少一名球員4分鐘",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "取消白隊7號資格及作出書面報告（裁判出示紅牌及藍牌）",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "8:10a",
+        "16:6b",
+        "16:9c"
+      ]
+    },
+    {
+      "QuestionNumber": "16.9",
+      "Phrase": "白隊3號被判退場2分鐘。離開球場後，在比賽恢復前，白隊3號在替補區內對黑隊球隊職員B作出嚴重不君子行為。就在這之前，黑隊球隊職員B在未經允許下跑入場內。黑隊的球隊職員在此之前並未受到任何處罰。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "取消白隊3號資格，無須作出書面報告（裁判出示紅牌）",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "警告黑隊球隊職員B",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "白隊場內減少兩名球員2分鐘",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "白隊場內減少一名球員4分鐘",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "4:2",
+        "8:9",
+        "16:1b",
+        "16:6b",
+        "16:9c"
+      ]
+    },
+    {
+      "QuestionNumber": "16.10",
+      "Phrase": "當一名球員被取消資格時，該隊場內須減少一名球員2分鐘，惟下列情況除外：",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "半場休息時，作出嚴重不君子行為",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "在比賽場外犯規",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "比賽開始前",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "因侮辱裁判",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "16:11b"
+      ]
+    },
+    {
+      "QuestionNumber": "16.11",
+      "Phrase": "中場休息時，白隊7號在場內襲擊黑隊守門員12號。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "取消白隊7號資格，作出書面報告（裁判出示紅牌及藍牌），下半場開始時白隊場內減少一名球員2分鐘",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "警告白隊7號",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "口頭警告白隊7號，因為比賽正值中斷期間",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "8:6",
+        "16:6a",
+        "16:10",
+        "17:10"
+      ]
+    },
+    {
+      "QuestionNumber": "16.12",
+      "Phrase": "中場休息時，裁判在前往更衣室的途中受到黑隊7號侮辱。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "取消黑隊7號資格，無須作出書面報告（裁判出示紅牌）",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "黑隊7號退場2分鐘",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "下半場開始時，黑隊場內減少一名球員2分鐘",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "取消黑隊7號資格，作出書面報告（裁判出示紅牌及藍牌）",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "8:10a",
+        "16:6b",
+        "16:10",
+        "17:10"
+      ]
+    },
+    {
+      "QuestionNumber": "16.13",
+      "Phrase": "上半場完場鳴哨後，黑隊5號和白隊9號在場內發生碰撞並因而對罵起來。白隊9號用雙手推黑隊5號的胸部，致使黑隊5號差點失去身體平衡。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "下半場開始時，白隊9號被判退場2分鐘",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "取消白隊9號資格，無須作出書面報告（裁判出示紅牌），下半場開始時白隊場內減少一名球員2分鐘",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "取消白隊9號資格，下半場開始時白隊不減少球員",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "取消白隊9號資格，作出書面報告（裁判出示紅牌及藍牌），下半場開始時白隊場內減少一名球員2分鐘",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "8:9",
+        "16:10",
+        "16:6b"
+      ]
+    },
+    {
+      "QuestionNumber": "16.14",
+      "Phrase": "比賽結束後，白隊10號向裁判大叫：「你們把我們的勝利偷走了，白痴！」如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "警告白隊10號",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "取消白隊10號資格，作出書面報告（裁判出示紅牌及藍牌）",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "作出書面報告",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "警告白隊10號，作出書面報告",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "16:11c"
+      ]
+    },
+    {
+      "QuestionNumber": "16.15",
+      "Phrase": "半場休息期間，白隊9號在場內毆打黑隊球隊職員B，黑隊球隊職員B隨即辱罵白隊9號。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "取消白隊9號資格，作出書面報告（裁判出示紅牌及藍牌），下半場開始時白隊場內減少一名球員2分鐘",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "取消黑隊球隊職員B資格，作出書面報告（裁判出示紅牌及藍牌），下半場開始時黑隊場內減少一名球員2分鐘",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "取消白隊9號資格（裁判出示紅牌），下半場開始時白隊不減少球員",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "取消黑隊球隊職員B資格（裁判出示紅牌），下半場開始時黑隊不減少球員",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "8:10a",
+        "16:6",
+        "16:10"
+      ]
+    },
+    {
+      "QuestionNumber": "16.16",
+      "Phrase": "白隊7號剛剛因第三次被罰退場2分鐘而被取消資格，他立即與裁判理論，並不願離開球場。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "無須進一步處理",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "白隊場內減少一名球員4分鐘",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "白隊場內減少兩名球員2分鐘",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "16:9b"
+      ]
+    },
+    {
+      "QuestionNumber": "16.17",
+      "Phrase": "白隊11號在上半場已被警告；在中場休息時，他又作出不君子行為。上半場結束時，白隊在場內以全隊人數作賽。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "警告白隊11號",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "白隊11號退場2分鐘",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "取消白隊11號資格",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "下半場開始時，白隊場內減少一名球員2分鐘",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "下半場開始時，白隊場內不減少球員",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "16:3d",
+        "16:5",
+        "16:10"
+      ]
+    },
+    {
+      "QuestionNumber": "16.18",
+      "Phrase": "白隊4號受傷，裁判鳴哨暫停，並出示手號允許白隊球隊職員進場治理受傷球員，白隊球隊職員A和B及黑隊球隊職員A進入場內，黑隊球隊職員A曾經被警告。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "不作處理",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "在比賽恢復後，黑隊場內不減少球員繼續比賽",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "黑隊球隊職員A退場2分鐘",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "取消黑隊球隊職員A資格（裁判出示紅牌）",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "在比賽恢復後，黑隊場內減少一名球員2分鐘",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "f",
+          "Phrase": "於球場內接受治理後，白隊4號必須離開球場，並且於其球隊完成3次進攻後，才可以進場比賽",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "4:11",
+        "16:3e",
+        "16:3 comment",
+        "Clarification 8c"
+      ]
+    },
+    {
+      "QuestionNumber": "16.19",
+      "Phrase": "黑隊9號對白隊9號作出嚴重犯規而被判取消資格，在比賽恢復前，黑隊9號又擊打白隊球隊職員A面部一下。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "取消黑隊9號資格，無須作出書面報告（裁判出示紅牌），黑隊場內減少兩名球員2分鐘",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "取消黑隊9號資格，無須作出書面報告（裁判出示紅牌），黑隊場內減少一名球員4分鐘",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "無須進一步處罰",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "取消黑隊9號資格，作出書面報告（裁判出示紅牌及藍牌），黑隊場內減少兩名球員2分鐘",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "取消黑隊9號資格，作出書面報告（裁判出示紅牌及藍牌），黑隊場內減少一名球員4分鐘",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "8:10a",
+        "16:9d"
+      ]
+    },
+    {
+      "QuestionNumber": "16.20",
+      "Phrase": "暫停後，黑隊8號首次被罰退場2分鐘。離開球場時，在比賽恢復前，他又以不君子的方式向裁判說話。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "黑隊8號加罰退場2分鐘，黑隊場內減少兩名球員2分鐘",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "黑隊8號加罰退場2分鐘，黑隊場內減少一名球員4分鐘",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "取消黑隊8號資格（裁判出示紅牌），黑隊場內減少兩名球員2分鐘",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "取消黑隊8號資格（裁判出示紅牌），黑隊場內減少一名球員4分鐘",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "8:7a",
+        "16:3d",
+        "16:9a"
+      ]
+    },
+    {
+      "QuestionNumber": "16.21",
+      "Phrase": "下列哪些情況，球隊場內須減少一名球員4分鐘？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "一名球員剛被取消資格，在離開球場時，他抗議裁判的判罰，而該行為一般會被判罰退場2分鐘",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "一名球員剛被罰退場2分鐘，在離開球場時，他再侮辱裁判而被判取消資格",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "一名球員因對對方球員作出不君子行為而被罰退場2分鐘，當他仍在場內時，他又擊打對方球員的面部而被裁判取消資格",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "一名球員因不君子行為而被罰退場2分鐘，他越過邊線後又走回場內提出抗議，裁判對他再加罰一次退場2分鐘",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "一名球員因向對方球員吐口水而被取消資格，在離開球場時又推裁判",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "f",
+          "Phrase": "一名球員因嚴重犯規而被取消資格，離開球場後，在比賽重新恢復後，他坐在觀眾席又侮辱裁判",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "16:9"
+      ]
+    },
+    {
+      "QuestionNumber": "16.22",
+      "Phrase": "比賽進行到7:00時，白隊5號被罰退場2分鐘，比賽恢復前，他因抗議而被加罰另一次退場2分鐘。比賽過一分鐘後，他跑進場內；計時員鳴哨，由於他非法進場而再一次被罰退場2分鐘。這樣白隊5號便被取消資格，這時他再侮辱裁判。如何處理？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "白隊7:00至8:00，場內減少一名球員；8:00至10:00場內減少兩名球員；10:00至11:00場內減少一名球員",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "白隊7:00至8:00，場內減少一名球員；8:00至11:00場內減少兩名球員；11:00至12:00場內減少一名球員",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "白隊7:00至8:00，場內減少兩名球員；8:00至10:00場內減少三名球員；10:00至11:00場內減少兩名球員",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "白隊7:00至8:00，場內減少兩名球員；8:00至10:00場內減少四名球員；10:00至11:00場內減少兩名球員",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "取消白隊5號資格，作出書面報告（裁判出示紅牌及藍牌）",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "8:10a",
+        "16:3a",
+        "16:6d",
+        "16:9d"
+      ]
+    },
+    {
+      "QuestionNumber": "16.23",
+      "Phrase": "白隊球隊職員C在上半場因不君子行為被警告。比賽進行至35:50時，白隊球隊職員B以激烈手勢表示不滿裁判的判決，因而被判退場2分鐘。在比賽結束前3分鐘，白隊球隊職員A在未經裁判允許下進場。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "警告白隊球隊職員A",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "白隊球隊職員A退場2分鐘；白隊場內減少一名球員2分鐘；白隊球隊職員A可以留在替補區",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "白隊球隊職員A退場2分鐘；白隊場內減少一名球員2分鐘；白隊球隊職員A必須離開替補區",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "取消白隊球隊職員A資格（裁判出示紅牌），白隊場內減少一名球員2分鐘",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "取消白隊球隊職員A資格及作出書面報告（裁判出示紅牌及藍牌），白隊場內減少一名球員2分鐘",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "16:6c"
+      ]
+    },
+    {
+      "QuestionNumber": "16.24",
+      "Phrase": "黑隊11號入球。射門時，他被白隊10號從側面推，因而部分失去身體控制。裁判判白隊10號退場2分鐘。白隊10號離開球場後，裁判鳴哨開球，但在開球尚未執行前，白隊9號作為額外球員進入場內。技術代表隨即鳴哨暫停。此時公開計時器顯示白隊10號的退場尚餘1分鐘58秒。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "白隊9號退場2分鐘",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "白隊場內減少兩名球員2分鐘",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "白隊場內減少兩名球員1分鐘58秒。1分鐘58秒後，首個退場時間屆滿，白隊場內減少一名球員另外2秒。",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "由白隊開球恢復比賽",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "由黑隊擲自由球恢復比賽",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "f",
+          "Phrase": "暫停",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "2:8",
+        "4:4-6",
+        "15:7",
+        "16:3a"
+      ]
+    },
+    {
+      "QuestionNumber": "16.25",
+      "Phrase": "白隊控球，球賽進行中。白隊球隊職員B投訴裁判未有對黑隊作出退場判罰。技術代表因此中斷比賽，裁判向白隊球隊職員B出示黃牌。在比賽重新開始前，他因該判罰再次投訴，裁判判罰他退場2分鐘。其後，白隊球隊職員B辱罵裁判為「白痴」。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "白隊場內減少一名球員4分鐘",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "白隊場內減少兩名球員2分鐘",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "白隊場內減少一名球員2分鐘",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "取消白隊球隊職員B資格，無須作出書面報告（裁判出示紅牌）",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "取消白隊球隊職員B資格及作出書面報告（裁判出示紅牌及藍牌）",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "f",
+          "Phrase": "在比賽稍後階段，可向白隊另一名球隊職員出示黃牌及／或判罰退場2分鐘",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "g",
+          "Phrase": "黃牌、退場2分鐘及取消資格，須一併記錄於記錄表",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "h",
+          "Phrase": "由白隊擲自由球恢復比賽",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "i",
+          "Phrase": "由黑隊擲自由球恢復比賽",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "8:7-10",
+        "13:1a",
+        "16:6",
+        "16:8",
+        "16:9"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "RuleNumber": "18",
+  "Name": "計時員及記錄員",
+  "Questions": [
+    {
+      "QuestionNumber": "18.1",
+      "Phrase": "下列哪些是屬於規則內關於計時員和記錄員的分工？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "監察替補球員進出的情況，僅屬於計時員的職責",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "一般而言，只有計時員才可以在必要時中斷比賽",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "如發現替補球員過早進場，記錄員必須鳴哨",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "若沒有使用公開計時器，計時員必須讓球隊知道比賽進行了多少時間或剩餘時間",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "數算受傷球員在場內接受治理後完成的進攻次數是計時員及記錄員的共同責任",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "18:1",
+        "18:2"
+      ]
+    },
+    {
+      "QuestionNumber": "18.2",
+      "Phrase": "白隊5號有一明顯得分機會，白隊球隊職員A侮辱計時員。就在白隊5號正準備射門時，計時員鳴哨。此行為只有計時員注意到。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "黑隊自由球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "處罰白隊球隊職員A",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "白隊自由球",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "白隊七米球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "作出書面報告",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "Clarification 7"
+      ]
+    },
+    {
+      "QuestionNumber": "18.3",
+      "Phrase": "白隊球隊職員代表侮辱記錄員，但裁判或技術代表均沒有察覺；在接著的比賽中斷時，記錄員將事件知會裁判。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "取消白隊球隊職員代表資格，作出書面報告（裁判出示紅牌及藍牌）",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "白隊球隊職員代表退場2分鐘",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "作出書面報告",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "警告白隊球隊職員代表",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "不會進行個人處罰",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "18:1",
+        "Clarification 7B"
+      ]
+    },
+    {
+      "QuestionNumber": "18.4",
+      "Phrase": "白隊在黑隊自由球線處控球；這時，技術代表中斷比賽，並告訴裁判黑隊球隊職員A辱罵他。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "警告黑隊球隊職員A，作出書面報告",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "取消黑隊球隊職員A資格，作出書面報告（裁判出示紅牌及藍牌）",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "由白隊在黑隊替補區擲自由球恢復比賽",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "由白隊在黑隊自由球線擲自由球恢復比賽",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "8:10a",
+        "13:6",
+        "16:6b",
+        "Clarification 7B",
+        "Substitution Area Regulations 5"
+      ]
+    },
+    {
+      "QuestionNumber": "18.5",
+      "Phrase": "白隊在黑隊自由球線處控球，計時員鳴哨中斷比賽，並告訴裁判白隊球隊職員A侮辱他，但這個行為只有計時員本人注意到。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "作出書面報告",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "白隊球隊職員A被判退場2分鐘，作出書面報告",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "由黑隊在白隊替補區擲自由球恢復比賽",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "由白隊在黑隊自由球線擲自由球恢復比賽",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "13:4a",
+        "Clarification 7B"
+      ]
+    },
+    {
+      "QuestionNumber": "18.6",
+      "Phrase": "比賽期間，白隊球隊職員A重複地移向記錄檯旁指導其球員，同時亦抗議裁判的判決。由於比賽場館嘈吵，裁判未有察覺此事。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "計時員必須即時中斷比賽，並通知裁判有關白隊球隊職員A的不當行為",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "計時員須等待下一次比賽中斷時，通知裁判有關白隊球隊職員A的不當行為",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "漸進處罰白隊球隊職員A",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "不可進行處罰",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "Clarification 7B",
+        "Substitution Area Regulations 5"
+      ]
+    },
+    {
+      "QuestionNumber": "18.7",
+      "Phrase": "如果裁判不知道球隊違犯替補區規則時（非替補犯規），計時員或記錄員應何時通知裁判？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "立即",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "下一次比賽中斷時",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "Clarification 7B"
+      ]
+    },
+    {
+      "QuestionNumber": "18.8",
+      "Phrase": "若技術代表在「球賽進行」時因白隊犯規而中斷比賽，應由黑隊控球恢復比賽嗎？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "是",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "不是",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "Clarification 7B"
+      ]
+    }
+  ]
+}

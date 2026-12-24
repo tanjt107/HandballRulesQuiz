@@ -1,0 +1,501 @@
+{
+  "RuleNumber": "13",
+  "Name": "自由球",
+  "Questions": [
+    {
+      "QuestionNumber": "13.1",
+      "Phrase": "白隊擲自由球，在白隊5號拿到球前，黑隊6號拾起球，以手臂夾着球向自己的球門跑去，跑了幾步後，他把球滾回給白隊5號。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "黑隊6號退場2分鐘",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "鳴哨後白隊擲自由球",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "警告黑隊6號",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "比賽繼續",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "暫停",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "8:8b",
+        "13:5",
+        "15:5b",
+        "16:3f"
+      ]
+    },
+    {
+      "QuestionNumber": "13.2",
+      "Phrase": "黑隊7號持球並試圖發動快速反攻，但被白隊17號抱住。裁判正準備鳴哨時，黑隊8號已經接住球。根據得益原則，裁判沒有鳴哨。黑隊8號接球後射門，白隊守門員12號將球擋住，並準備發動快速反攻。在此之前，兩隊均已被警告三次。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "比賽繼續",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "白隊17號退場2分鐘",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "白隊守門員球",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "暫停",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "黑隊自由球",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "2:8a",
+        "8:3",
+        "13:2",
+        "16:3b"
+      ]
+    },
+    {
+      "QuestionNumber": "13.3",
+      "Phrase": "白隊獲得自由球時，黑隊6號持球走到距離擲自由球地點4米處。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "警告黑隊6號",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "黑隊6號退場2分鐘",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "取消黑隊6號資格（裁判出示紅牌）",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "白隊在原犯規地點擲自由球",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "白隊在球所在位置擲自由球",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "8:8b",
+        "13:5",
+        "13:6 comment",
+        "16:3f"
+      ]
+    },
+    {
+      "QuestionNumber": "13.4",
+      "Phrase": "因白隊4號犯規判黑隊擲自由球，白隊4號拿着球穿過禁區，然後放下球。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "白隊4號退場2分鐘",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "警告白隊4號",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "黑隊七米球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "黑隊自由球",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "8:8b",
+        "13:5",
+        "16:3f"
+      ]
+    },
+    {
+      "QuestionNumber": "13.5",
+      "Phrase": "白隊5號持球時，白隊球隊職員B正在向裁判抗議，裁判鳴哨暫停並警告白隊球隊職員B。比賽應如何恢復？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "鳴哨後由黑隊在白隊替補區擲自由球",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "鳴哨後由白隊在白隊替補區擲自由球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "鳴哨後由白隊在比賽中斷時球所在地點擲自由球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "黑隊在白隊替補區擲界外球",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "8:7a",
+        "13:1a",
+        "13:6",
+        "16:1b"
+      ]
+    },
+    {
+      "QuestionNumber": "13.6",
+      "Phrase": "在雙方都沒有違例，亦沒有球隊申請隊暫停的情況下，場內裁判鳴哨中斷了比賽。就在場內裁判鳴哨前的一刻，黑隊13號將球射向白隊球門。鳴哨後，球進入了球門，白隊守門員1號來不及撲救。比賽應如何恢復？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "黑隊自由球",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "白隊自由球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "黑隊七米球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "黑隊得分",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "13:4a"
+      ]
+    },
+    {
+      "QuestionNumber": "13.7",
+      "Phrase": "白隊7號在快速反攻中射門，當時有一名黑隊球員在他與守門員之間，球擊中黑隊守門員12號的頭部，黑隊12號倒地。球從黑隊12號反彈給獨自站在禁區線外的白隊9號，白隊9號隨即將球射向空門。就在球越過球門線前，裁判鳴哨中斷比賽。黑隊守門員12號需要在場內接受治理。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "白隊得分",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "白隊七米球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "鳴哨後白隊擲自由球",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "暫停",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "黑隊12號必須離開球場，並且於其球隊完成3次進攻後，才可以進場比賽",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "4:11",
+        "8:8d",
+        "13:4b",
+        "Clarification 2 and 8"
+      ]
+    },
+    {
+      "QuestionNumber": "13.8",
+      "Phrase": "裁判判黑隊9號獲得自由球，但球仍在白隊5號手中。白隊5號持球走向其中一名裁判，並禮貌地將球交給他。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "白隊5號退場2分鐘，黑隊在球所在地點擲自由球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "警告白隊5號，黑隊在球所在地點擲自由球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "白隊5號退場2分鐘，黑隊在犯規地點擲自由球",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "警告白隊5號，黑隊在犯規地點擲自由球",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "8:8b",
+        "13:5",
+        "13:6 comment",
+        "16:3f"
+      ]
+    },
+    {
+      "QuestionNumber": "13.9",
+      "Phrase": "當裁判判白隊得七米球後，白隊5號出現替補犯規。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "黑隊自由球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "白隊七米球",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "白隊5號退場2分鐘",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "警告白隊球隊職員代表",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "4:5",
+        "13:3",
+        "16:3a"
+      ]
+    },
+    {
+      "QuestionNumber": "13.10",
+      "Phrase": "有關擲自由球的位置，下列哪些說法是正確的？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "判自由球後，若球沒有立即放下，容許對隊在球所在的位置擲自由球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "替補犯規後，若在比賽中斷時球所在的位置比在替補區擲球更為有利，擲球隊可在該位置擲自由球",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "因消極比賽而判的自由球，總是在判罰時球所在的位置執行擲球",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "在中線擲自由球的位置，其橫向誤差範圍大致如同開球",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "7:11",
+        "13:6",
+        "13:6 comment"
+      ]
+    },
+    {
+      "QuestionNumber": "13.11",
+      "Phrase": "黑隊11號持球進攻，並試圖擺脫防守球員白隊2號。由於觀眾席傳來哨子聲，白隊2號停了下來，沒有繼續防守，黑隊11號得以在無人防守下準備射門。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "黑隊七米球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "暫停，詢問計時員",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "白隊自由球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "黑隊自由球",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "13:4a"
+      ]
+    },
+    {
+      "QuestionNumber": "13.12",
+      "Phrase": "白隊在黑隊自由球線附近控球進攻，黑隊球隊職員A強烈抗議裁判判決，使裁判中斷比賽。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "漸進處罰黑隊球隊職員A",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "白隊在黑隊的替補區擲自由球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "白隊在黑隊自由球線擲自由球",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "8:7",
+        "13:6",
+        "Substitution Area Regulations 5+6"
+      ]
+    },
+    {
+      "QuestionNumber": "13.13",
+      "Phrase": "警告黑隊6號後，裁判隨即鳴哨由白隊擲自由球。鳴哨時，場內裁判沒有發現白隊11號站在自由球線與禁區線之間，白隊11號接球後有明顯得分機會，底線裁判發現了這個情況。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "繼續比賽",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "更正位置後，鳴哨重擲自由球",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "由底線裁判判黑隊自由球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "由底線裁判警告白隊11號",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "暫停",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "13:7",
+        "15:1",
+        "15:5b"
+      ]
+    },
+    {
+      "QuestionNumber": "13.14",
+      "Phrase": "白隊持球，黑隊已經在防守位置。白隊4號傳球給在邊線附近跑動的白隊8號，白隊8號撞到一名在觀眾席與球場之間行走並踏着邊線的攝影師，白隊8號未能接住球並失去身體平衡。在裁判中斷比賽之前，球已經越過邊線。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "黑隊界外球恢復比賽",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "白隊自由球恢復比賽",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "暫停",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "根據所屬總會的規定在記錄表上註明",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "13:4"
+      ]
+    },
+    {
+      "QuestionNumber": "13.15",
+      "Phrase": "黑隊進攻，裁判判黑隊2號擲自由球。在黑隊2號擲球前，黑隊11號拉倒了白隊8號。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "鳴哨後黑隊自由球",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "鳴哨後白隊自由球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "暫停",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "漸進處罰黑隊11號",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "直接判罰黑隊11號退場2分鐘",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "f",
+          "Phrase": "取消黑隊11號資格（裁判出示紅牌）",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "8:3",
+        "8:4",
+        "13:3"
+      ]
+    }
+  ]
+}

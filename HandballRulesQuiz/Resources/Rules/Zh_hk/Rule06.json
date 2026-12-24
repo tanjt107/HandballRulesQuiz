@@ -1,0 +1,794 @@
+{
+  "RuleNumber": "6",
+  "Name": "禁區",
+  "Questions": [
+    {
+      "QuestionNumber": "6.1",
+      "Phrase": "球停在禁區線上，白隊7號拿起球準備射門。此時白隊7號有明顯得分機會，但被對隊不合法防守，如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "黑隊自由球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "白隊自由球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "白隊七米球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "黑隊守門員球",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "1:3",
+        "6:5",
+        "12:1"
+      ]
+    },
+    {
+      "QuestionNumber": "6.2",
+      "Phrase": "黑隊8號拾起在白隊禁區地面上滾動的球，並射進球門內。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "白隊自由球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "白隊守門員球",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "得分",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "開球",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "6:5",
+        "12:1"
+      ]
+    },
+    {
+      "QuestionNumber": "6.3",
+      "Phrase": "白隊3號雙腳站在比賽場區，接住白隊守門員彈回的球。當白隊3號受到黑隊10號的正確阻截時，他把球在己方禁區內拍了幾次。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "比賽繼續",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "黑隊七米球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "黑隊自由球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "白隊自由球",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "6:5"
+      ]
+    },
+    {
+      "QuestionNumber": "6.4",
+      "Phrase": "白隊7號站在黑隊禁區外，接到明顯處於禁區上空的球並射入球門。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "白隊得分",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "黑隊自由球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "黑隊守門員球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "鳴哨後由黑隊擲守門員球",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "6:5"
+      ]
+    },
+    {
+      "QuestionNumber": "6.5",
+      "Phrase": "白隊8號被對方幾個球員合法防守，於是他故意將球滾進己方的禁區。球停在禁區內，白隊守門員1號沒有拾起球。如何處理？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "白隊守門員球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "鳴哨後白隊擲守門員球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "黑隊七米球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "黑隊自由球",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "6:7b",
+        "13:1a"
+      ]
+    },
+    {
+      "QuestionNumber": "6.6",
+      "Phrase": "白隊5號將球傳入己方禁區，球擊中球門柱後滾向比賽場區。白隊守門員12號在禁區內將球拾起，並傳給白隊7號，白隊7號把球射入球門。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "黑隊七米球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "得分",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "黑隊自由球",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "白隊守門員球",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "6:7b",
+        "13:1a"
+      ]
+    },
+    {
+      "QuestionNumber": "6.7",
+      "Phrase": "黑隊射門得分，白隊10號隨即開球。他發覺沒有隊友準備接球，於是將球回傳給站在禁區內的白隊守門員12號，白隊12號接球後，再把球傳給白隊9號。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "比賽繼續",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "黑隊七米球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "黑隊自由球",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "更正後重新開球",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "6:7b",
+        "13:1a"
+      ]
+    },
+    {
+      "QuestionNumber": "6.8",
+      "Phrase": "防守球員黑隊7號意識到如果白隊中鋒9號接球後將會單獨面對守門員，由於之前亦曾這樣做，他再次穿過禁區繞到白隊9號身前，以阻止其接球。當白隊9號接球時，黑隊7號已經回到禁區線外。白隊9號轉身後直接撞向黑隊7號。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "白隊七米球",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "白隊自由球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "黑隊自由球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "漸進處罰黑隊7號",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "6:2c",
+        "8:7f",
+        "14:1a",
+        "16:1b"
+      ]
+    },
+    {
+      "QuestionNumber": "6.9",
+      "Phrase": "黑隊守門員1號擋球後，球反彈向正在禁區線外準備接球的白隊4號，為阻擋這明顯得分機會，黑隊2號進入禁區阻礙白隊4號接球。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "白隊自由球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "白隊七米球",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "漸進處罰黑隊2號",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "取消黑隊2號資格（裁判出示紅牌）",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "6:2c",
+        "14:1a",
+        "Clarification 6a"
+      ]
+    },
+    {
+      "QuestionNumber": "6.10",
+      "Phrase": "白隊10號將球傳向己方禁區。白隊守門員1號從禁區內跳起，在空中接獲傳球並牢牢持球，然後在禁區外着地。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "比賽繼續",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "白隊守門員球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "黑隊自由球",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "黑隊七米球",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "5:3",
+        "5:6",
+        "6:7b"
+      ]
+    },
+    {
+      "QuestionNumber": "6.11",
+      "Phrase": "白隊11號將球回傳入禁區，白隊守門員1號在禁區內跳起，於空中接球並牢牢持球，着地時一隻腳落在禁區內，另一隻腳落在禁區外。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "比賽繼續",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "白隊守門員球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "黑隊自由球",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "黑隊七米球",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "5:3",
+        "5:6",
+        "6:7b"
+      ]
+    },
+    {
+      "QuestionNumber": "6.12",
+      "Phrase": "白隊7號持球並踏進對方禁區。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "黑隊自由球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "黑隊守門員球",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "鳴哨後，黑隊擲守門員球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "鳴哨後，由黑隊擲自由球",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "6:2a",
+        "12:1"
+      ]
+    },
+    {
+      "QuestionNumber": "6.13",
+      "Phrase": "球停留在白隊的禁區地面上。這時，計時員鳴哨指白隊5號替補犯規。如何處理？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "白隊守門員球",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "白隊5號退場2分鐘",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "黑隊在白隊自由球線擲自由球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "黑隊在白隊替補區擲自由球",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "4:5",
+        "6:5",
+        "second paragraph",
+        "13:3",
+        "16:3a"
+      ]
+    },
+    {
+      "QuestionNumber": "6.14",
+      "Phrase": "下列哪些情況須判守門員球？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "進攻球員持球踏進對方禁區內",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "沒有持球的進攻球員踏入對方禁區並取得得益時",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "進攻球員觸球使球越過對方外球門線時",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "球員持球踏進己方禁區",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "6:2a",
+        "12:1"
+      ]
+    },
+    {
+      "QuestionNumber": "6.15",
+      "Phrase": "白隊進攻，黑隊4號站在禁區線處防守。球在空中時，黑隊4號伸手觸球使球進入禁區內，黑隊守門員1號觸球後，球越過外球門線。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "白隊界外球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "白隊自由球",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "白隊七米球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "黑隊守門員球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "漸進處罰黑隊4號",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "6:7b"
+      ]
+    },
+    {
+      "QuestionNumber": "6.16",
+      "Phrase": "白隊守門員12號擋住射門後，在禁區內控制了球。當球還在他手中時，計時員因白隊10號替補犯規而鳴哨。如何處理？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "黑隊在白隊替補區擲自由球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "暫停",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "白隊守門員球",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "白隊10號退場2分鐘",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "黑隊在白隊自由球線擲自由球",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "2:8a",
+        "4:5",
+        "6:4",
+        "12:1",
+        "13:3"
+      ]
+    },
+    {
+      "QuestionNumber": "6.17",
+      "Phrase": "白隊守門員12號從禁區線外的比賽場區跳起，在空中接獲白隊4號的傳球後，將球擲出外球門線。然後，他在禁區內着地。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "白隊守門員球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "黑隊界外球",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "黑隊自由球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "警告白隊12號",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "5:3",
+        "6:7c"
+      ]
+    },
+    {
+      "QuestionNumber": "6.18",
+      "Phrase": "黑隊守門員1號封擋白隊9號的射門，球滾向比賽場區，黑隊一名球員正在禁區外準備接球。由於黑隊1號擋球時受傷，裁判鳴哨中斷比賽，鳴哨時球仍在禁區內。如何恢復比賽？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "白隊自由球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "黑隊守門員球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "黑隊自由球",
+          "Correct": true
+        }
+      ],
+      "RuleReferences": [
+        "6:5",
+        "13:4"
+      ]
+    },
+    {
+      "QuestionNumber": "6.19",
+      "Phrase": "球在白隊禁區地面上滾動。這時，計時員鳴哨指白隊5號替補犯規。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "白隊守門員球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "白隊5號退場2分鐘",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "黑隊在白隊自由球線擲自由球",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "黑隊在白隊替補區擲自由球",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "4:5",
+        "6:5",
+        "first paragraph",
+        "16:3a"
+      ]
+    },
+    {
+      "QuestionNumber": "6.20",
+      "Phrase": "白隊5號射門，被黑隊守門員12號擋出，球飛越禁區上空並飛向獨自站在禁區線處準備接球的白隊中鋒11號。黑隊2號跳起，在禁區上空將球打向邊線。由於球上有手膠，球停留在禁區內，守門員並未觸及球。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "黑隊守門員球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "白隊自由球",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "白隊七米球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "漸進處罰黑隊2號",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "6:7b",
+        "13:1b:"
+      ]
+    },
+    {
+      "QuestionNumber": "6.21",
+      "Phrase": "黑隊守門員1號封擋射門後，試圖將球傳給準備快攻的黑隊6號，當黑隊1號傳球時，他觸及禁區線，黑隊6號接到球並射門得分。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "得分有效",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "白隊自由球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "更正後，鳴哨重擲守門員球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "得分無效",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "6:1",
+        "1:3"
+      ]
+    },
+    {
+      "QuestionNumber": "6.22",
+      "Phrase": "白隊6號快速反攻，跳起射門後落在黑隊禁區內，黑隊守門員12號擋出射門後，球反彈至白隊11號，白隊11號射門得分。此時，白隊6號躺在禁區內，位於白隊11號和黑隊守門員12號之間。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "白隊得分",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "黑隊守門員球",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "黑隊自由球",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "6:2a"
+      ]
+    },
+    {
+      "QuestionNumber": "6.23",
+      "Phrase": "白隊在空門狀態下進攻。黑隊守門員1號封擋白隊11號的射門，並擲守門員球直接射向空門。白隊10號從己方禁區外起跳試圖封擋，在禁區上空觸球，球越過外球門線，白隊10號隨後在禁區內着地。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "白隊守門員球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "黑隊自由球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "黑隊七米球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "黑隊界外球",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "漸進處罰白隊10號",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "6:3",
+        "11:1"
+      ]
+    },
+    {
+      "QuestionNumber": "6.24",
+      "Phrase": "白隊在空門狀態下進攻。黑隊守門員1號封擋白隊11號的射門，並擲守門員球直接射向空門。白隊10號從己方禁區外起跳試圖封擋，在禁區上空接住球，隨後持球在禁區內着地。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "黑隊自由球",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "黑隊七米球",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "直接判罰白隊10號退場2分鐘",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "不用判罰",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "6:2",
+        "8:8i",
+        "14:1a",
+        "Clarification"
+      ]
+    },
+    {
+      "QuestionNumber": "6.25",
+      "Phrase": "黑隊5號射門，白隊守門員12號撲救成功，但在撲救過程中頭部撞到球門柱倒地受傷。此時，黑隊3號在白隊禁區線處接到反彈球，並且擁有明顯得分機會。如何判決？",
+      "Answers": [
+        {
+          "AnswerNumber": "a",
+          "Phrase": "給予黑隊3號得益",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "b",
+          "Phrase": "立即中斷比賽",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "c",
+          "Phrase": "由黑隊擲七米球恢復比賽",
+          "Correct": false
+        },
+        {
+          "AnswerNumber": "d",
+          "Phrase": "由黑隊擲自由球恢復比賽",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "e",
+          "Phrase": "暫停",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "f",
+          "Phrase": "裁判可允許白隊兩人進入球場，為白隊12號提供治理",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "g",
+          "Phrase": "白隊12號接受治理後，必須離開球場，並於其球隊完成3次進攻後，才可以再次進場",
+          "Correct": true
+        },
+        {
+          "AnswerNumber": "h",
+          "Phrase": "白隊12號接受治理後，無須離開球場即可繼續比賽",
+          "Correct": false
+        }
+      ],
+      "RuleReferences": [
+        "4:11",
+        "clarification 8",
+        "guideline 6:8"
+      ]
+    }
+  ]
+}
