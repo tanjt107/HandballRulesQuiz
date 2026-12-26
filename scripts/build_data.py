@@ -327,13 +327,6 @@ def stage_pages(stage_dir: Path) -> None:
     privacy_dir.mkdir(exist_ok=True)
     shutil.copy2(DOCS_DIR / "index.html", privacy_dir / "index.html")
 
-    app_redirect = stage_dir / "app"
-    app_redirect.mkdir(exist_ok=True)
-    (app_redirect / "index.html").write_text(
-        '<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=../"><a href="../">Continue</a>\n',
-        "utf-8",
-    )
-
     h = hashlib.sha256()
     for p in sorted(stage_dir.rglob("*")):
         if p.is_file() and p.name != "sw.js":
