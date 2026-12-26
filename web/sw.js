@@ -20,7 +20,8 @@ self.addEventListener("activate", (e) => {
 
 self.addEventListener("fetch", (e) => {
   const { request } = e;
-  if (request.method !== "GET" || new URL(request.url).origin !== self.location.origin) return;
+  const url = new URL(request.url);
+  if (request.method !== "GET" || url.origin !== self.location.origin || url.pathname.includes("/privacy")) return;
   e.respondWith(
     caches.match(request).then((hit) => hit || fetch(request).then((res) => {
       if (res.ok && res.type === "basic") caches.open(CACHE_NAME).then((c) => c.put(request, res.clone()));

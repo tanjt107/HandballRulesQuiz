@@ -315,24 +315,32 @@ def validate(en: dict, zh: dict) -> None:
 def stage_pages(stage_dir: Path) -> None:
     if stage_dir.exists():
         shutil.rmtree(stage_dir)
-    stage_dir.mkdir(parents=True)
-    shutil.copy2(DOCS_DIR / "index.html", stage_dir / "index.html")
+    shutil.copytree(WEB_DIR, stage_dir)
     (stage_dir / ".nojekyll").write_text("", "utf-8")
 
-    app_dir = stage_dir / "app"
-    shutil.copytree(WEB_DIR, app_dir)
-    data_dir = app_dir / "data"
+    data_dir = stage_dir / "data"
     data_dir.mkdir(exist_ok=True)
     for name in ("bundle_en.json", "bundle_zh_hk.json"):
         shutil.copy2(COMPILED_DIR / name, data_dir / name)
 
+    privacy_dir = stage_dir / "privacy"
+    privacy_dir.mkdir(exist_ok=True)
+    shutil.copy2(DOCS_DIR / "index.html", privacy_dir / "index.html")
+
+    app_redirect = stage_dir / "app"
+    app_redirect.mkdir(exist_ok=True)
+    (app_redirect / "index.html").write_text(
+        '<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=../"><a href="../">Continue</a>\n',
+        "utf-8",
+    )
+
     h = hashlib.sha256()
-    for p in sorted(app_dir.rglob("*")):
+    for p in sorted(stage_dir.rglob("*")):
         if p.is_file() and p.name != "sw.js":
-            h.update(str(p.relative_to(app_dir)).encode())
+            h.update(str(p.relative_to(stage_dir)).encode())
             h.update(p.read_bytes())
     ver = h.hexdigest()[:10]
-    sw = app_dir / "sw.js"
+    sw = stage_dir / "sw.js"
     sw.write_text(sw.read_text("utf-8").replace("__CACHE_VERSION__", ver), "utf-8")
     print(f"Staged {stage_dir} (cache: {ver})")
 
