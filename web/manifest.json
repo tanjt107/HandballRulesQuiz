@@ -1,0 +1,25 @@
+{
+  "name": "Handball Rules Quiz · 手球規則測驗",
+  "short_name": "Handball Quiz",
+  "description": "100% offline indoor handball rules quiz (432 questions + offline 2025 rulebook lookup) in Traditional Chinese (HK) and English.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b2239",
+  "theme_color": "#0a66c2",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
