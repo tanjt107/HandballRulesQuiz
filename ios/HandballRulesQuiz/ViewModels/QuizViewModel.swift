@@ -126,6 +126,14 @@ final class QuizViewModel {
         persist()
     }
 
+    func syncFromPlatform() async {
+        let updated = await loader.syncFromPlatformIfNeeded()
+        guard updated, submissionResult == nil, selectedAnswerIDs.isEmpty else { return }
+        if loadBank(for: language) {
+            recomputeActivePool()
+        }
+    }
+
     func resetSession() {
         completedQuestionIDs = []
         if selectedRuleNumbers.isEmpty {

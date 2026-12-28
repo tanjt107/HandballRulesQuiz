@@ -1,8 +1,11 @@
 const STORAGE_KEY = "HandballRulesQuiz.SavedSession.v1";
 const BANNER_KEY = "HandballRulesQuiz.InstallBannerDismissed.v1";
+const MANIFEST_SHA_KEY = "HandballRulesQuiz.PlatformRulesSha.v1";
+const BUNDLE_CACHE_NAME = "hk-handball-rules-bundles-v1";
+const PLATFORM_API_BASE = "https://hk-handball-data-api.hkhandball.workers.dev";
 const LANGS = [
-  { id: "zh_hk", label: "繁體中文（香港）", file: "./data/bundle_zh_hk.json" },
-  { id: "en", label: "English", file: "./data/bundle_en.json" },
+  { id: "zh_hk", label: "繁體中文（香港）", file: "./data/bundle_zh_hk.json", remotePath: "/v1/snapshots/rules/bundle_zh_hk.json" },
+  { id: "en", label: "English", file: "./data/bundle_en.json", remotePath: "/v1/snapshots/rules/bundle_en.json" },
 ];
 const ICONS = {
   square: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="4"/></svg>`,
@@ -31,11 +34,63 @@ const str = () => S.bundle?.strings || {};
 
 async function loadBundle(lang) {
   if (cache.has(lang)) return cache.get(lang);
-  const res = await fetch((LANGS.find((l) => l.id === lang) || LANGS[0]).file);
+  const entry = LANGS.find((l) => l.id === lang) || LANGS[0];
+  if ("caches" in window) {
+    try {
+      const store = await caches.open(BUNDLE_CACHE_NAME);
+      const cached = await store.match(`${PLATFORM_API_BASE}${entry.remotePath}`);
+      if (cached) {
+        const data = await cached.json();
+        if (Array.isArray(data?.rules) && Array.isArray(data?.questions)) {
+          cache.set(lang, data);
+          return data;
+        }
+      }
+    } catch {}
+  }
+  const res = await fetch(entry.file);
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   const data = await res.json();
   cache.set(lang, data);
   return data;
+}
+
+async function syncRemoteBundlesInBackground() {
+  if (!("caches" in window)) return;
+  try {
+    const mRes = await fetch(`${PLATFORM_API_BASE}/v1/rules/manifest`, { cache: "no-store" });
+    if (!mRes.ok) return;
+    const manifest = await mRes.json();
+    if (!manifest?.ready || !manifest?.sha256) return;
+    if (localStorage.getItem(MANIFEST_SHA_KEY) === manifest.sha256) return;
+
+    const store = await caches.open(BUNDLE_CACHE_NAME);
+    const updated = new Map();
+    for (const entry of LANGS) {
+      const remoteUrl = `${PLATFORM_API_BASE}${manifest.bundles?.[entry.id] || entry.remotePath}`;
+      const res = await fetch(remoteUrl, { cache: "no-store" });
+      if (!res.ok) return;
+      const text = await res.text();
+      const parsed = JSON.parse(text);
+      if (!Array.isArray(parsed?.rules) || !Array.isArray(parsed?.questions)) return;
+      await store.put(
+        `${PLATFORM_API_BASE}${entry.remotePath}`,
+        new Response(text, { headers: { "Content-Type": "application/json; charset=utf-8" } })
+      );
+      updated.set(entry.id, parsed);
+    }
+
+    localStorage.setItem(MANIFEST_SHA_KEY, manifest.sha256);
+    for (const [id, data] of updated.entries()) cache.set(id, data);
+
+    // Refresh active bundle immediately only when the user isn't mid-question
+    if (S.bundle && S.picks.size === 0 && !S.result && updated.has(S.lang)) {
+      S.bundle = updated.get(S.lang);
+      S.qMap = new Map(S.bundle.questions.map((q) => [q.id, q]));
+      recomputePool();
+      render();
+    }
+  } catch {}
 }
 
 function save() {
@@ -342,5 +397,6 @@ addEventListener("appinstalled", () => { S.installPrompt = null; localStorage.se
     S.currentID = saved?.currentQuestionID && S.remaining.has(saved.currentQuestionID) ? saved.currentQuestionID : pickRandom(null);
     save();
     render();
+    syncRemoteBundlesInBackground();
   } catch (err) { S.error = String(err); render(); }
 })();

@@ -7,6 +7,9 @@ struct HandballRulesQuizApp: App {
     var body: some Scene {
         WindowGroup {
             QuizView(viewModel: viewModel)
+                .task {
+                    await viewModel.syncFromPlatform()
+                }
         }
     }
 }
