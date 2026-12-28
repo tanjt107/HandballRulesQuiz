@@ -29,8 +29,8 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Compile shared bundles & stage GitHub Pages site
-        run: python3 scripts/build_data.py --stage-pages _site
+      - name: Stage GitHub Pages site using bundles from hk-handball-data
+        run: python3 scripts/stage_pages.py --stage-pages _site
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
