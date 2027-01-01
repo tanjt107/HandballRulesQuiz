@@ -1,13 +1,14 @@
 # Handball Rules Quiz
 
-**手球規則測驗** (`HandballRulesQuiz`) — 100% offline-first indoor handball rules quiz (432 IHF questions across 19 rule chapters + built-in 2025 rulebook lookup) in Traditional Chinese (Hong Kong) and English, shipping as both a native iOS app and a zero-dependency PWA.
+**手球規則測驗 Web PWA** (`handball-quiz-web`) — 100% offline-first indoor handball rules quiz (432 IHF questions across 19 rule chapters + built-in 2025 rulebook lookup) in Traditional Chinese (Hong Kong) and English.
 
 | | |
 | --- | --- |
-| **Live PWA** | [https://tanjt107.github.io/HandballRulesQuiz/](https://tanjt107.github.io/HandballRulesQuiz/) |
-| **Privacy Policy** | [https://tanjt107.github.io/HandballRulesQuiz/privacy/](https://tanjt107.github.io/HandballRulesQuiz/privacy/) |
-| **Data source** | `hk-handball-data` (`/v1/rules/manifest` & `/v1/snapshots/rules/*`) |
-| **Platforms** | iOS 18+ (SwiftUI, Swift 6) · Web PWA (Vanilla JS + Service Worker) |
+| **Live PWA** | [https://tanjt107.github.io/handball-quiz-web/](https://tanjt107.github.io/handball-quiz-web/) |
+| **Privacy Policy** | [https://tanjt107.github.io/handball-quiz-web/privacy/](https://tanjt107.github.io/handball-quiz-web/privacy/) |
+| **iOS App Repo** | [`handball-quiz-ios`](https://github.com/tanjt107/handball-quiz-ios) |
+| **Data source** | `hk-handball-api` (`/v1/rules/manifest` & `/v1/snapshots/rules/*`) |
+| **Platform** | Web PWA (Vanilla JS + Service Worker) |
 
 This is an independent, non-commercial study tool and is not affiliated with IHF or HAHKC.
 
@@ -27,9 +28,8 @@ This is an independent, non-commercial study tool and is not affiliated with IHF
 | Target | Technologies | Hosting / Distribution |
 | --- | --- | --- |
 | Web PWA | Vanilla HTML, CSS, ES Modules, Web App Manifest, Service Worker (`sw.js`) | **GitHub Pages** (auto-staged via `deploy-pages.yml`) |
-| iOS app | Swift 6 (strict concurrency), SwiftUI, XcodeGen (`ios/project.yml`), XCTest | **Xcode / App Store** |
 | Staging script | Python 3.12 stdlib (`scripts/stage_pages.py`) | **GitHub Actions** |
-| Rulebook & quiz compiler | Python pipeline (`pipelines/rules/`) | **`hk-handball-data`** (separate repo) |
+| Rulebook & quiz compiler | Python pipeline (`pipelines/rules/`) | **`hk-handball-api`** (separate repo) |
 
 ---
 
@@ -47,37 +47,14 @@ python3 scripts/stage_pages.py --stage-pages _site
 python3 -m http.server 8000 --directory _site
 ```
 
-Open `http://localhost:8000`. Override the upstream API base with `DATA_PLATFORM_API_URL` if testing against a local `hk-handball-data` Worker.
-
-### iOS app (macOS)
-
-**Prerequisites:** Xcode 16+, [XcodeGen](https://github.com/yonaskolb/XcodeGen) (if modifying `ios/project.yml`).
-
-```bash
-cd ios
-xcodegen generate
-open HandballRulesQuiz.xcodeproj
-```
-
-Run tests from Xcode or via CLI:
-
-```bash
-xcodebuild -project ios/HandballRulesQuiz.xcodeproj \
-  -scheme HandballRulesQuiz \
-  -destination 'generic/platform=iOS Simulator' \
-  build CODE_SIGN_ALLOWED=NO
-```
+Open `http://localhost:8000`. Override the upstream API base with `DATA_PLATFORM_API_URL` if testing against a local `hk-handball-api` Worker.
 
 ---
 
 ## Project structure
 
 ```text
-HandballRulesQuiz/
-├── ios/
-│   ├── project.yml                  # XcodeGen manifest (iOS 18+, Swift 6)
-│   ├── HandballRulesQuiz/           # SwiftUI views, ViewModels, Models, Services (QuizBundleLoader, SessionStore)
-│   └── HandballRulesQuizTests/      # Unit tests
+handball-quiz-web/
 ├── web/                             # Zero-dependency offline PWA (index.html, app.js, styles.css, sw.js, manifest.json)
 ├── shared/compiled/                 # Offline fallback bundles (bundle_en.json, bundle_zh_hk.json)
 ├── scripts/stage_pages.py           # Stages _site with live/fallback bundles, privacy page, and hashed SW cache
